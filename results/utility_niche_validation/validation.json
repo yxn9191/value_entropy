@@ -1,0 +1,11 @@
+{
+  "status": "passed",
+  "utility_ledger_rows": 54000,
+  "all_H_values_recomputed_from_individual_utilities": true,
+  "all_productivity_blocks_constant": true,
+  "primary_TCR_rho": 0.9570113775489208,
+  "primary_minus_ACT_rho": 0.9548470160176632,
+  "DEA_status": "All efficiency values tied; correlation undefined, not zero",
+  "new_classification": "Fixed monetary precision 1e-6; replaces original six ratio bins",
+  "evidence_scope": "Conditional synthetic mechanism experiment, with all strong input controls and cached-directory counterexample retained"
+}

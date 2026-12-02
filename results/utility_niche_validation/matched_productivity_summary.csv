@@ -1,0 +1,5 @@
+protocol,target,correct,target_tie,wrong
+cached,ACT,960,0,960
+cached,TCR,966,120,834
+serial,ACT,1917,0,3
+serial,TCR,1920,0,0

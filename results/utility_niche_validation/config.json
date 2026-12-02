@@ -1,0 +1,61 @@
+{
+  "population": 100,
+  "steps": 300,
+  "seeds": [
+    700,
+    701,
+    702,
+    703,
+    704,
+    705,
+    706,
+    707,
+    708,
+    709,
+    710,
+    711,
+    712,
+    713,
+    714,
+    715,
+    716,
+    717,
+    718,
+    719
+  ],
+  "utility_levels": [
+    1,
+    2,
+    4,
+    5,
+    10,
+    20,
+    25,
+    50,
+    100
+  ],
+  "productivity_scales": [
+    0.98,
+    1.0,
+    1.02
+  ],
+  "classification_precision": 1e-06,
+  "channels": 10,
+  "protocols": [
+    "serial",
+    "cached"
+  ],
+  "bootstrap_replicates": 1000,
+  "bootstrap_seed": 20261202,
+  "gamma": 1,
+  "H0": 0.884,
+  "primary_input_regime": "financial_plus_H",
+  "other_input_regimes": [
+    "financial_only",
+    "financial_plus_reference_deviation",
+    "financial_plus_expected_work"
+  ],
+  "interpretation": "Synthetic utility-class mechanism consistency, not independent empirical validation or original six-bin reproduction",
+  "frozen_before_outcomes": true,
+  "freeze_time": "2026-12-02T07:51:10.632035+00:00"
+}

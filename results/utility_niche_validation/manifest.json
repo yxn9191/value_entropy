@@ -1,0 +1,11 @@
+{
+  "status": "complete",
+  "niche_measurement": "Computed U_i rounded at fixed monetary precision; never direct team counts",
+  "formula": "U_i=sum(R-C)/T, gamma=1; H=Shannon distribution of U_i classes; original public VE and P*VE",
+  "original_six_bins_changed": true,
+  "interpretation": "Synthetic utility-class mechanism consistency, not independent empirical validation or original six-bin reproduction",
+  "config_sha256": "f326d105ae39a4028fb1ab25c1bccf8f23f279f2846a8dad221896e565ab46f8",
+  "runs": 1080,
+  "seed_clusters": 20,
+  "all_protocols_and_input_regimes_retained": true
+}
