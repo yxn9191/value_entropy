@@ -2,6 +2,18 @@
 
 This standalone synthetic example measures niche entropy from **computed individual utilities**, not administrative team labels. It implements a conditional mechanism experiment inspired by the paper's organizational-cost tradeoff. It is not an independent empirical validation or a reproduction of the original six-bin configuration.
 
+## Audit status
+
+The independent audit found that these are controlled synthetic queue configurations, **not original agent-based service runs**. The 540 rows contain only180 unique queue traces. Financial scales deliberately replicate TCR/ACT, explaining Linear's exact zero correlation and zero-width intervals. The serial architecture builds in the same m=10 optimum as the reference-entropy mechanism. The numerical results reproduce, but they cannot establish independent general superiority. Strong input controls and the repaired natural-dynamics supplement do not support a stable Ours-over-Linear conclusion.
+
+Use the audited seven-method table and raw data in [the audit package](../../results/utility_niche_validation/audit/AUDIT_REPORT.md). DEA is excluded there because every efficiency is exactly one. The original eight-method files remain immutable provenance. No model or target was optimized in the audit.
+
+```sh
+python example/utility_niche_validation/audit.py --input results/utility_niche_validation --output /tmp/utility_audit
+```
+
+The optional `--natural` argument accepts an extracted `natural_evolution_source.zip` directory. It identifies that dataset as lifecycle/price-repaired, not an unchanged paper reproduction.
+
 ## Model
 
 Each provider has a recurring production-capacity contract, settled daily for 300 steps. The raw contract file records its reward, cost, number of settlements and computed utility. Individual utility remains `sum(reward - cost) / T`, with gamma 1 and no additional CRRA transformation, matching the public implementation. Providers are classified by their computed utility rounded to a monetary precision of 0.000001, fixed before the experiment. Shannon entropy is calculated from these utility-class occupancies. Changing rewards changes the classes even without changing any team labels.

@@ -1,0 +1,9 @@
+protocol,regime,samples,unique_case_ids,same_set,id_join_used,ACT_direction,UTC_direction
+serial,financial_plus_H,540,540,True,True,-1,-1
+serial,financial_only,540,540,True,True,-1,-1
+serial,financial_plus_reference_deviation,540,540,True,True,-1,-1
+serial,financial_plus_expected_work,540,540,True,True,-1,-1
+cached,financial_plus_H,540,540,True,True,-1,-1
+cached,financial_only,540,540,True,True,-1,-1
+cached,financial_plus_reference_deviation,540,540,True,True,-1,-1
+cached,financial_plus_expected_work,540,540,True,True,-1,-1

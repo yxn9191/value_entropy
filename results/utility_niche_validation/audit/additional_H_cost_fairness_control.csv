@@ -1,0 +1,19 @@
+protocol,regime,method,target,rho,scope
+serial,financial_plus_H_cost,EWM-TOPSIS,TCR,-0.03054145307991461,Additional input-direction control only; no model parameter fitting
+serial,financial_plus_H_cost,EWM-TOPSIS,ACT,0.00011001809148722932,Additional input-direction control only; no model parameter fitting
+serial,financial_plus_H_cost,EWM-TOPSIS,UTC,-0.028239907296329178,Additional input-direction control only; no model parameter fitting
+serial,financial_plus_H_cost,MEREC-CoCoSo,TCR,-0.030746317921553027,Additional input-direction control only; no model parameter fitting
+serial,financial_plus_H_cost,MEREC-CoCoSo,ACT,0.0014825215119171299,Additional input-direction control only; no model parameter fitting
+serial,financial_plus_H_cost,MEREC-CoCoSo,UTC,-0.031527582119338274,Additional input-direction control only; no model parameter fitting
+serial,financial_plus_H_cost,CRITIC-EDAS,TCR,-0.030888072098285153,Additional input-direction control only; no model parameter fitting
+serial,financial_plus_H_cost,CRITIC-EDAS,ACT,0.0014893565943144976,Additional input-direction control only; no model parameter fitting
+serial,financial_plus_H_cost,CRITIC-EDAS,UTC,-0.028504265427579643,Additional input-direction control only; no model parameter fitting
+cached,financial_plus_H_cost,EWM-TOPSIS,TCR,-0.9468201105208413,Additional input-direction control only; no model parameter fitting
+cached,financial_plus_H_cost,EWM-TOPSIS,ACT,-0.968161197252383,Additional input-direction control only; no model parameter fitting
+cached,financial_plus_H_cost,EWM-TOPSIS,UTC,-0.9624723997529007,Additional input-direction control only; no model parameter fitting
+cached,financial_plus_H_cost,MEREC-CoCoSo,TCR,-0.9633492017013425,Additional input-direction control only; no model parameter fitting
+cached,financial_plus_H_cost,MEREC-CoCoSo,ACT,-0.988349708317656,Additional input-direction control only; no model parameter fitting
+cached,financial_plus_H_cost,MEREC-CoCoSo,UTC,-0.9869484558899825,Additional input-direction control only; no model parameter fitting
+cached,financial_plus_H_cost,CRITIC-EDAS,TCR,-0.9677906692403546,Additional input-direction control only; no model parameter fitting
+cached,financial_plus_H_cost,CRITIC-EDAS,ACT,-0.9929064392921899,Additional input-direction control only; no model parameter fitting
+cached,financial_plus_H_cost,CRITIC-EDAS,UTC,-0.9859439733379296,Additional input-direction control only; no model parameter fitting

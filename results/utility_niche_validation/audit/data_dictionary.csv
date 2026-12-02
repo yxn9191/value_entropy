@@ -1,0 +1,17 @@
+field,definition
+sample_id,Unique protocol:case key; use this rather than row order
+seed,"Independent synthetic workload random seed,700..719"
+scale,"Assigned financial scale, not learned agent productivity"
+levels,Assigned number of equal-sized utility tiers
+P,Sum of provider utilities; near-constant by design
+H,Entropy of utility classes at fixed precision1e-6
+original_six_bin_H,Diagnostic projection onto the public six relative-utility bins; not substituted into primary scores
+queue_signature,Hash of operational task trace excluding financial scale
+original_ABM_run,Always false for these synthetic configurations
+component_ready_count,Tasks whose randomly generated ready time is within the cutoff
+completed,Tasks whose queue finish is at/before300
+TCR,completed/300 arrivals
+ACT,Mean finish-arrival only for completed tasks
+UTC,"Assigned production costs plus actual spent platform operations, divided by completed"
+total_cost_numerator,Explicit numerator used for UTC; overlaps scoring cost input
+H_side,"Below/equal/above reference entropy, numerical tolerance1e-12"

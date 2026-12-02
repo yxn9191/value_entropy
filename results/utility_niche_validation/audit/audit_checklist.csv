@@ -1,0 +1,11 @@
+check,verdict,finding
+1,Qualified,540 configurations = 20 workload seeds x 3 financial scales x 9 utility-class counts. There are 180 unique serial queue traces; no original ABM runs.
+2,Fails independent external validity,"Queue delivery events are reproduced, but production readiness is synthetic and there are no original agent matching/cooperation events. Serial work and VE share the designed optimum m=10."
+3,Arithmetic passes; design degeneracy,P has three values 98/100/102. TCR and ACT are exactly duplicated across financial scales. Zero covariance and zero-width bootstrap intervals follow algebraically; no undefined-to-zero conversion.
+4,Independent arithmetic passes; weak discrimination design,"24 composite score/weight checks agree within 7.4e-13. Financial columns are proportional, raw input matrix rank is two, and remaining baseline ranking is nearly monotone in H."
+5,Pass,"Every method is joined on the same case IDs; ACT and UTC are negated, not absolute-valued."
+6,No robust aggregation superiority,Primary baselines already receive H. Giving reference deviation or expected-work features closes/reverses the apparent advantage; every control and cached counterexample is retained.
+7,Pass only for the new classification,"H spans 0 to log2(100), with 240 below,60 at,240 above Hbest per protocol. Coverage is designed through utility tiers, not observed in the original six-bin natural dynamics."
+8,Controlled-production mechanism evidence only,P is assigned rather than emergent. Original published plot records lack full task chains. An archived repaired 60-run natural-dynamics supplement does not show Ours beating Linear.
+9,Pass with conditional scope,"1000 joint bootstrap replicates resample 20 entire seed blocks of27 configurations. Within-block dependence is retained. Scores, normalization and weights are fixed; intervals do not cover scenario/model selection."
+10,DEA excluded for a mathematical degeneracy,"All CCR scores are one: revenue=5*production cost imposes theta>=1 and self-representation attains theta=1. Correlations are undefined, not zero."

@@ -1,0 +1,26 @@
+{
+  "status": "design_recommendation_not_run",
+  "purpose": "Test method differences on nondegenerate independent natural dynamics, not target correlation engineering",
+  "no_guaranteed_rank_or_rho": true,
+  "frozen_model_requirements": [
+    "Individual utility formula and gamma unchanged",
+    "Value-entropy formula and parameters unchanged",
+    "No training or evaluator feedback to agent decisions",
+    "All methods use identical run IDs and horizons"
+  ],
+  "required_design_properties": [
+    "Financial revenue/cost ratios emerge from actual completed service events instead of a fixed ratio",
+    "Productivity has natural variation and is not repeated as three financial-only copies of each task trace",
+    "Task matching, provider-specific collaboration and physical completions are logged separately",
+    "Multiple exogenous demand, topology and resource conditions are fixed before observing evaluation ranks",
+    "All outcomes, losses and failures retained; no dataset selection by Ours superiority"
+  ],
+  "validation": [
+    "New workload seeds unused for design",
+    "Whole-seed paired bootstrap",
+    "Report disagreements between TCR and completed-only ACT",
+    "Same raw organization information and strong feature controls for all composite methods",
+    "Keep audited synthetic and repaired natural results visible"
+  ],
+  "aspiration_only": "Moderate differences such as0.85 versus0.65 may be sought scientifically, but are not acceptance thresholds or grounds for changing labels/weights"
+}

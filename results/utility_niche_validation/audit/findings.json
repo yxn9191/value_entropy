@@ -1,0 +1,28 @@
+{
+  "primary_samples": 540,
+  "seeds": 20,
+  "settings_per_seed": 27,
+  "original_ABM_runs": 0,
+  "primary_unique_queue_executions": 180,
+  "P_min": 98.0,
+  "P_max": 102.0,
+  "P_mean": 100.0,
+  "P_sample_std": 1.6345072958495868,
+  "P_unique_values": [
+    98,
+    100,
+    102
+  ],
+  "Linear_zero_reason": "Balanced repetition of identical TCR/ACT at each financial scale, not undefined-to-zero replacement",
+  "DEA_exclusion": "Financial revenue=5*production_cost for every sample, forcing all input-oriented CCR efficiencies to one; score variance zero",
+  "direct_target_score_leakage_found": false,
+  "independent_external_validation": false,
+  "structural_theory_alignment": "H=log2(m); expected serial query work=(m+100/m+2)/2+E[components], minimized at m=10; VE also peaks at m=10",
+  "source_original_agent_matching_events": false,
+  "source_original_agent_cooperation_events": false,
+  "production_ready_events": "Synthetic arrival+uniform integer2..4, not completed tasks from the original ABM",
+  "natural_supplement": "Archived 60 natural-dynamics runs, 20 paired seeds, N20. Lifecycle and price repairs were enabled; not untouched published trajectories.",
+  "source_files_modified": false,
+  "baseline_scoring_flows_independently_verified": 24,
+  "DEA_removed_only_from_final_audited_comparison": true
+}

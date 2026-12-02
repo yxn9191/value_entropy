@@ -1,0 +1,7 @@
+protocol,H_side,samples
+cached,above,240
+cached,below,240
+cached,equal,60
+serial,above,240
+serial,below,240
+serial,equal,60

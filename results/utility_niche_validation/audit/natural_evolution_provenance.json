@@ -1,0 +1,11 @@
+{
+  "scope": "Archived 60 natural-dynamics runs, 20 paired seeds, N20. Lifecycle and price repairs were enabled; not untouched published trajectories.",
+  "source": "/Users/yxn/value_entropy_archive/20261202/historical_results/value_entropy_benchmark/lifecycle_repair_20261201/v2_runs_20seeds",
+  "source_hashes": {
+    "runs.csv": "1b2ac6e0af47596c903fae93999e9c7a8579b56b800ee0146768f4ec5cf9645c",
+    "orders.csv": "bd36f6330714768fbcc1d42ad637e29e170dce3d7a43707cfc825e26592da578",
+    "lifecycle_events.csv": "a037df395eccdc272f0f9014fa458b8f9515f39625f66c5c2121831902e3cf10",
+    "operating_cost_events.csv": "c959fcbd23bef569dcebc660ff5cfd6fcf48056926734ad87c22cd30a61e62cc",
+    "manifest.json": "4a58a86b9cc2c3ca7bb9956b5b469909bfe5b1c30cc69ab8f028fcc3ac950c7f"
+  }
+}
