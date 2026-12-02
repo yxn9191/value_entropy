@@ -1,0 +1,35 @@
+{
+  "status": "specified_before_any_formal_correlations",
+  "created_utc": "2026-12-02T09:17:42.090421+00:00",
+  "purpose": "Check information/accounting scope, not tune or replace the frozen primary cohort",
+  "interpretation": "Supplementary analysis added after simulation started; not an original preregistered primary test",
+  "criteria": [
+    "realized_revenue",
+    "processing_cost",
+    "movement_cost",
+    "operating_cost",
+    "H"
+  ],
+  "benefits": [
+    true,
+    false,
+    false,
+    false,
+    true
+  ],
+  "composite_methods": [
+    "EWM-TOPSIS",
+    "MEREC-CoCoSo",
+    "CRITIC-EDAS"
+  ],
+  "unchanged_comparators": [
+    "Linear",
+    "Shannon",
+    "Shannon-P",
+    "Ours"
+  ],
+  "scope": "Whole-system actual revenue/debit events instead of endpoint providers original bookings",
+  "direct_TCR_ACT_features": false,
+  "caveat": "Realized revenue shares fulfillment events with TCR; cost overlaps UTC. This is an input-fairness sensitivity, not an independent ground-truth label.",
+  "all_240_runs_retained": true
+}
