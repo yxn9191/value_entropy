@@ -1,0 +1,15 @@
+{
+  "status": "passed",
+  "samples": 240,
+  "seed_clusters": 20,
+  "independent_correlations": 63,
+  "independently_recomputed_bootstrap_regimes": 3,
+  "bootstrap_replicates_per_regime": 2000,
+  "independent_composite_computations": 9,
+  "maximum_composite_error": 6.050715484207103e-15,
+  "original_sources_unchanged": true,
+  "frozen_implementation_unchanged": true,
+  "exogenous_pairing_verified": true,
+  "unique_physical_journal_hashes": 240,
+  "verification_code_sha256": "26927500522896302e6f36fa5e30e3a8d1d5545ec765518eef8c71ebb5103651"
+}

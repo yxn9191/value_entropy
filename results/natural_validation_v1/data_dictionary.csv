@@ -1,0 +1,23 @@
+field,definition,unit
+run_id,Unique seed and factorial-condition ID,run
+seed,Common exogenous/behavior seed; bootstrap cluster,cluster
+degree,ER graph expected degree parameter; probability=degree/100,edges/provider
+demand,Multiplier of original public arrival-intensity curve,ratio
+resource_scale,Initial and replacement resource endowment multiplier,ratio
+TCR,"Actually fully completed tasks divided by all arrivals at steps [0,300)",ratio
+ACT,"Mean actual last-member fulfillment time minus arrival, completed tasks only",steps
+UTC,All incurred operating debit events divided by actual full completions,money/completion
+P,Sum of original gamma=1 Ui over endpoint original population,money/step
+H,Shannon entropy of original six utility/mean-utility bins,bits
+H_best,Original log2(sqrt(population)) reference,bits
+VE,Original exp(abs((0.884-H_best)/H_best)-abs((H-H_best)/H_best)),ratio
+Ours,P multiplied by original VE,score
+current_booked_revenue,Cumulative original booked rewards of endpoint provider population,money
+current_booked_cost,Cumulative original booked costs of endpoint provider population,money
+current_booked_processing,"Processing part of current booked costs, observed at booking",money
+current_booked_movement,"Movement part of current booked costs, observed at booking",money
+current_booked_operating,"Operating part of current booked costs, including forecast deferred costs",money
+realized_revenue,"Cash income actually credited to providers during fulfillment, full system",money
+total_operating_cost,"Actual whole-system processing, movement, idle and deferred operating debits",money
+matched_count,Orders accepted by a complete provider team; distinct from actual fulfillment,tasks
+completed_count,Orders with unique fulfillment events from every assigned required provider,tasks

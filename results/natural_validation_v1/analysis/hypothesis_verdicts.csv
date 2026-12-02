@@ -1,0 +1,9 @@
+hypothesis_or_check,verdict,evidence
+High positive primary TCR alignment,not_supported,Ours rho=-0.156021
+Ours above Linear on primary TCR,not_supported,"delta=-0.060897, paired interval below zero"
+Ours above Linear on ACT,not_supported,"delta=-0.070356, paired interval below zero"
+Ours above Linear on auxiliary UTC,supported_in_this_cohort,"delta=0.104451, paired interval above zero"
+Ours above Shannon-P in pooled TCR coefficient,numerical_increment_only,Both coefficients remain negative
+Strong near-productivity discrimination,not_supported,Ours TCR41/77; Linear40/77; Shannon-P42/77; EWM75/77
+Two-sided reference coverage,not_supported,All240 entropy observations below reference
+Independent numerical verification,passed,63 correlations; paired cluster bootstrap; 9 independent composite computations

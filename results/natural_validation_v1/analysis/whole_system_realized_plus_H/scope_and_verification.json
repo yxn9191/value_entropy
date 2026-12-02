@@ -1,0 +1,18 @@
+{
+  "status": "passed",
+  "supplementary": true,
+  "primary_test_unchanged": true,
+  "whole_reference_set_retained": true,
+  "run_count": 240,
+  "plan_sha256": "7969391d858f3ebd93a13b29e053dadfac6d19c04f40f90741c4b080018d530a",
+  "analysis_code_sha256": "8659eeab9046616c0b4f2c2ebebc5791dc34a28b5ea211d2b0f01d9cec470ad2",
+  "source_mapping": {
+    "current_booked_revenue": "realized_revenue",
+    "current_booked_processing": "processing_cost",
+    "current_booked_movement": "movement_cost",
+    "current_booked_operating": "operating_cost"
+  },
+  "external_counts_and_latencies_excluded_from_inputs": true,
+  "income_overlap": "Actual receipts share fulfillment events with TCR; interpret as information-scope control",
+  "cost_overlap": "Actual expense overlaps UTC; auxiliary outcome only"
+}
