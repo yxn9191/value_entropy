@@ -1,0 +1,22 @@
+{
+  "status": "passed",
+  "technical_seeds": [
+    8801
+  ],
+  "full_length_runs": 2,
+  "steps": 300,
+  "correlations_computed": false,
+  "independent_journal_cost_checks": true,
+  "trajectory_outcomes_exactly_reproduced": true,
+  "completed_order_counts": [
+    416,
+    606
+  ],
+  "technical_issues_resolved": [
+    "Legacy relative CSV exports isolated by per-run working directory; original root files restored exactly",
+    "Retired providers lose positions; booking cost components now observed at original booking event instead of reconstructed from retired position"
+  ],
+  "failed_smoke_records_preserved_at": "/private/tmp/natural-smoke-v1-isolated",
+  "passed_smoke_records": "/private/tmp/natural-smoke-v1-components",
+  "no_conditions_selected_from_scores": true
+}

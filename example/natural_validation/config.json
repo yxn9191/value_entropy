@@ -1,0 +1,121 @@
+{
+  "design": "natural_factorial_v1",
+  "steps": 300,
+  "population": 100,
+  "seeds": [
+    9000,
+    9001,
+    9002,
+    9003,
+    9004,
+    9005,
+    9006,
+    9007,
+    9008,
+    9009,
+    9010,
+    9011,
+    9012,
+    9013,
+    9014,
+    9015,
+    9016,
+    9017,
+    9018,
+    9019
+  ],
+  "smoke_seeds": [
+    8801
+  ],
+  "conditions": [
+    {
+      "degree": 2,
+      "demand": 0.15,
+      "resource_scale": 1.0
+    },
+    {
+      "degree": 2,
+      "demand": 0.15,
+      "resource_scale": 3.0
+    },
+    {
+      "degree": 2,
+      "demand": 0.5,
+      "resource_scale": 1.0
+    },
+    {
+      "degree": 2,
+      "demand": 0.5,
+      "resource_scale": 3.0
+    },
+    {
+      "degree": 8,
+      "demand": 0.15,
+      "resource_scale": 1.0
+    },
+    {
+      "degree": 8,
+      "demand": 0.15,
+      "resource_scale": 3.0
+    },
+    {
+      "degree": 8,
+      "demand": 0.5,
+      "resource_scale": 1.0
+    },
+    {
+      "degree": 8,
+      "demand": 0.5,
+      "resource_scale": 3.0
+    },
+    {
+      "degree": 24,
+      "demand": 0.15,
+      "resource_scale": 1.0
+    },
+    {
+      "degree": 24,
+      "demand": 0.15,
+      "resource_scale": 3.0
+    },
+    {
+      "degree": 24,
+      "demand": 0.5,
+      "resource_scale": 1.0
+    },
+    {
+      "degree": 24,
+      "demand": 0.5,
+      "resource_scale": 3.0
+    }
+  ],
+  "primary_target": "TCR",
+  "secondary_target": "negative ACT with TCR jointly reported",
+  "auxiliary_target": "negative UTC",
+  "primary_information_regime": "financial_plus_H",
+  "bootstrap_replicates": 2000,
+  "bootstrap_seed": 20261203,
+  "productivity_pair_threshold": 0.05,
+  "cohort": "All arrivals at steps [0,300); completion observed by cutoff 300",
+  "model": "Original public Ui gamma=1, six utility-ratio bins, VE H0=0.884; fixed RL checkpoint and no training",
+  "acceptance": "Technical validity and nondegeneracy; no minimum correlation, rank, or method gap is required",
+  "evaluation_blinding": "Do not compute smoke correlations or adjust grid after formal evaluation",
+  "inference": "Resample whole seed blocks with all 12 configurations; fixed weights conditional primary; refit weights bootstrap sensitivity",
+  "fairness_regimes": [
+    "financial_only",
+    "financial_plus_H",
+    "financial_plus_reference_deviation"
+  ],
+  "input_features": [
+    "current_booked_revenue",
+    "current_booked_processing",
+    "current_booked_movement",
+    "current_booked_operating"
+  ],
+  "limitations": [
+    "Cost overlaps UTC; booked income overlaps fulfilled output indirectly",
+    "Six original bins at N100 cannot cover reference entropy on both sides",
+    "Lifecycle guards and stable ID hash are explicit runtime fixes; not unchanged published trajectories"
+  ],
+  "financial_scope": "Endpoint providers cumulative original booked flows; same alive population as original P. Whole-system realized flows exported separately."
+}
