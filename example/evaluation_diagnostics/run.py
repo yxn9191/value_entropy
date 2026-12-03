@@ -43,6 +43,17 @@ def weighted_summary(correct, ties, outcomes, weights):
     return accuracy,tie_rate
 
 
+def phase_valid(frame, cutoff, category=None, allowed_endpoint=None):
+    """The original step ends after increment then RL contract booking."""
+    valid=frame.step.between(0,cutoff)
+    endpoint=frame.step.eq(cutoff)
+    if category is None:
+        valid &= ~endpoint
+    else:
+        valid &= ~endpoint | frame[category].eq(allowed_endpoint)
+    return bool(valid.all())
+
+
 def physical_audit(root,runs):
     records=[];demand=[]
     for r in runs.itertuples():
@@ -60,7 +71,9 @@ def physical_audit(root,runs):
         check(not starts.index.duplicated().any(),'duplicate_contract_start')
         check(not done.index.duplicated().any(),'duplicate_service_completion')
         check(set(arrivals.index)==set(orders.order_id),'arrival_set_mismatch')
-        for ev in [events,costs,revenues]:check(ev.step.between(0,r.steps-1).all(),'physical_event_outside_half_open_window')
+        check(phase_valid(events,r.steps,'event','service_start'),'invalid_lifecycle_phase')
+        check(phase_valid(costs,r.steps,'category','processing'),'invalid_cash_cost_phase')
+        check(phase_valid(revenues,r.steps),'invalid_revenue_phase')
         for o in orders.itertuples():
             check(arrivals.loc[o.order_id,'step']==o.arrival_step,'arrival_timestamp_mismatch')
             if pd.notna(o.match_step):check(o.match_step>=o.arrival_step,'match_before_arrival')
@@ -90,7 +103,10 @@ def physical_audit(root,runs):
         np.testing.assert_allclose([completed.mean(),(orders.loc[completed,'completion_step']-orders.loc[completed,'arrival_step']).mean(),costs.amount.sum()/completed.sum()], [r.TCR,r.ACT,r.UTC],rtol=1e-10)
         records.append(dict(run_id=r.run_id,seed=r.seed,violations=';'.join(sorted(set(violations))),
             max_cash_balance_error=error,arrivals=len(orders),starts=len(starts),service_completions=len(done),
-            pending_contracts=int((~realized_mask).sum()),booked_reward=positive.booked_reward.sum(),
+            pending_contracts=int((~realized_mask).sum()),
+            endpoint_contract_starts=int((events.event.eq('service_start') & events.step.eq(r.steps)).sum()),
+            endpoint_processing_cost=float(costs.loc[costs.step.eq(r.steps),'amount'].sum()),
+            booked_reward=positive.booked_reward.sum(),
             pending_booked_reward=pending,pending_reward_fraction=pending/positive.booked_reward.sum(),
             realized_reward=revenues.amount.sum(),booking_reconciliation_error=reconcile,
             maximum_physical_event_step=events.step.max(),maximum_booking_step=books.step.max()))

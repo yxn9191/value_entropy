@@ -18,3 +18,7 @@ Run with the project benchmark environment:
 PYTHONDONTWRITEBYTECODE=1 OPENBLAS_NUM_THREADS=1 .venv-benchmark/bin/python -m unittest example.evaluation_diagnostics.test_diagnostics
 PYTHONDONTWRITEBYTECODE=1 OPENBLAS_NUM_THREADS=1 .venv-benchmark/bin/python -m example.evaluation_diagnostics.run --input results/candidate_budget_validation_v3 --output results/evaluation_diagnostics_v4/candidate_budget_v3
 ```
+
+## Endpoint clock audit correction
+
+The first diagnostic incorrectly assumed every event had to fall in [0,T). The original simulator executes the provider schedule at times0..T-1, increments the clock, then starts new RL contracts and immediately charges processing at times1..T. At the terminal state, service_start and its processing charge at T are legitimate observed events, while arrivals, service completions and realized revenues remain before T. The phase-aware validator explicitly encodes this order and still rejects future or wrongly phased events. This corrects the audit assumption; it does not change the simulator, UTC definition, bookings or any primary scores. The initial diagnostic attempt is archived with its warning for reproducibility.

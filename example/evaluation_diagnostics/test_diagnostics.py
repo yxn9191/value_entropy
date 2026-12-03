@@ -1,7 +1,7 @@
 import unittest
 import numpy as np
 import pandas as pd
-from example.evaluation_diagnostics.run import candidates,weighted_summary,KINDS
+from example.evaluation_diagnostics.run import candidates,weighted_summary,phase_valid,KINDS
 
 class DiagnosticsTests(unittest.TestCase):
     def test_cross_seed_pairs_are_not_silently_discarded(self):
@@ -14,6 +14,13 @@ class DiagnosticsTests(unittest.TestCase):
         self.assertEqual(len(pairs),1);self.assertEqual(pairs.iloc[0].scope,'cross_seed')
         demand.loc[1,'A']+=.03
         self.assertTrue(candidates(runs,demand,cfg).empty)
+
+    def test_endpoint_phase_preserves_original_clock(self):
+        frame=pd.DataFrame({'step':[299,300],'event':['completion','service_start']})
+        self.assertTrue(phase_valid(frame,300,'event','service_start'))
+        self.assertFalse(phase_valid(frame,300))
+        frame.loc[1,'event']='completion'
+        self.assertFalse(phase_valid(frame,300,'event','service_start'))
 
     def test_ties_and_empty_bootstrap_are_explicit(self):
         correct=np.array([[True]*7,[False]*7,[True]*7]);ties=np.array([[False]*7,[True]*7,[False]*7])
