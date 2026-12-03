@@ -1,0 +1,27 @@
+{
+  "status": "passed",
+  "composite_formula_checks": 27,
+  "maximum_formula_error": 2.4424906541753444e-15,
+  "independently_recomputed_bootstrap_replicates": 3000,
+  "primary_difference_checks": [
+    {
+      "target": "TCR",
+      "ci_low": -0.14637851416753112,
+      "ci_high": -0.004428290064964591,
+      "independently_verified": true
+    },
+    {
+      "target": "ACT",
+      "ci_low": -0.1375807940904894,
+      "ci_high": -0.006759443339960369,
+      "independently_verified": true
+    },
+    {
+      "target": "UTC",
+      "ci_low": -0.1494525788154597,
+      "ci_high": -0.0034337031167458454,
+      "independently_verified": true
+    }
+  ],
+  "all_observations_and_input_bases_retained": true
+}

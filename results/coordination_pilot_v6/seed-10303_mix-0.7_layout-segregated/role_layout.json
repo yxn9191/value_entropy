@@ -1,0 +1,14 @@
+{
+  "cross_role_edge_fraction": 0.23,
+  "role_counts": {
+    "C": 33,
+    "A": 34,
+    "B": 33
+  },
+  "edge_count": 200,
+  "role_mean_degrees": {
+    "A": 3.9411764705882355,
+    "B": 4.0606060606060606,
+    "C": 4.0
+  }
+}

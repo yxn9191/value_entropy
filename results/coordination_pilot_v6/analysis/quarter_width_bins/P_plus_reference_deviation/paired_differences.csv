@@ -1,0 +1,19 @@
+measurement,basis,target,comparison,delta_rho,ci_low,ci_high
+quarter_width_bins,P_plus_reference_deviation,TCR,Ours - Linear,0.026355670278348176,-0.0009236961647990372,0.05997358201387959
+quarter_width_bins,P_plus_reference_deviation,ACT,Ours - Linear,0.02384716732542813,0.0015593390433744762,0.052562070787110504
+quarter_width_bins,P_plus_reference_deviation,UTC,Ours - Linear,0.022661396574439996,-0.001195149699672562,0.05748265609514369
+quarter_width_bins,P_plus_reference_deviation,TCR,Ours - Shannon,1.2399025082448896,0.9664728999881238,1.5597147974654708
+quarter_width_bins,P_plus_reference_deviation,ACT,Ours - Shannon,1.2453227931488802,0.891575817641229,1.6039355520338088
+quarter_width_bins,P_plus_reference_deviation,UTC,Ours - Shannon,1.352437417654809,1.0489789029145555,1.644215530903328
+quarter_width_bins,P_plus_reference_deviation,TCR,Ours - Shannon-P,0.06239704938398927,0.009566221764150007,0.16495459819659092
+quarter_width_bins,P_plus_reference_deviation,ACT,Ours - Shannon-P,0.05520421607378123,0.007641731375867709,0.15011562603237527
+quarter_width_bins,P_plus_reference_deviation,UTC,Ours - Shannon-P,0.05638998682476937,0.0087059754649782,0.16399074991740992
+quarter_width_bins,P_plus_reference_deviation,TCR,Ours - EWM-TOPSIS,0.12209264256444785,0.01202073939849535,0.3461030503884679
+quarter_width_bins,P_plus_reference_deviation,ACT,Ours - EWM-TOPSIS,0.055335968379446654,-0.035282457879088236,0.16972398309561543
+quarter_width_bins,P_plus_reference_deviation,UTC,Ours - EWM-TOPSIS,0.11541501976284585,0.010301109350237758,0.3372688853671419
+quarter_width_bins,P_plus_reference_deviation,TCR,Ours - MEREC-CoCoSo,0.03604137910564109,-0.06837156928654753,0.2465297998234357
+quarter_width_bins,P_plus_reference_deviation,ACT,Ours - MEREC-CoCoSo,-0.010013175230566551,-0.08797345156140948,0.1402535657686212
+quarter_width_bins,P_plus_reference_deviation,UTC,Ours - MEREC-CoCoSo,0.031225296442687678,-0.06819680780899617,0.23864236661384042
+quarter_width_bins,P_plus_reference_deviation,TCR,Ours - CRITIC-EDAS,0.046122422987109224,-0.0737780739091447,0.22467384399944162
+quarter_width_bins,P_plus_reference_deviation,ACT,Ours - CRITIC-EDAS,-0.013306982872200335,-0.11476492340200739,0.07333994053518333
+quarter_width_bins,P_plus_reference_deviation,UTC,Ours - CRITIC-EDAS,0.04440052700922259,-0.06871489924017182,0.22438589540412027

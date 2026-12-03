@@ -1,0 +1,4 @@
+measurement,H_min,H_max,below_reference,above_reference
+half_width_bins,2.233799199157545,3.273202206538568,45,0
+native_six_bins,1.3225276708040905,2.5443365184177975,45,0
+quarter_width_bins,3.145192525010154,4.0554633812764935,4,41

@@ -1,0 +1,10 @@
+measurement,basis,eligible_pair_count
+half_width_bins,P_plus_H,4
+half_width_bins,P_plus_reference_deviation,4
+half_width_bins,financial_plus_H,4
+native_six_bins,P_plus_H,4
+native_six_bins,P_plus_reference_deviation,4
+native_six_bins,financial_plus_H,4
+quarter_width_bins,P_plus_H,4
+quarter_width_bins,P_plus_reference_deviation,4
+quarter_width_bins,financial_plus_H,4

@@ -1,0 +1,14 @@
+{
+  "status": "passed",
+  "run_count": 45,
+  "seed_clusters": 5,
+  "structural_ordering_valid": true,
+  "identical_graph_and_tasks_within_seed": true,
+  "original_formulas_and_policy_preserved": true,
+  "independent_point_correlations": 189,
+  "maximum_cash_balance_error": 1.8189894035458565e-11,
+  "exploratory": true,
+  "independent_holdout_run": false,
+  "bootstrap": "1000 whole-seed draws, conditional on fixed-reference scores and fitted weights",
+  "limitation": "External final-delivery stage has no provider feedback; only5 independent seeds; intervals are unstable and do not adjust for exploratory scenario/measurement comparisons"
+}

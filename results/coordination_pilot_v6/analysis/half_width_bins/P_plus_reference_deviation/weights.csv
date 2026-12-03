@@ -1,0 +1,7 @@
+method,criterion,benefit,weight
+EWM-TOPSIS,P,True,0.6997731632766917
+EWM-TOPSIS,reference_deviation,False,0.3002268367233083
+MEREC-CoCoSo,P,True,0.41043397135788806
+MEREC-CoCoSo,reference_deviation,False,0.5895660286421119
+CRITIC-EDAS,P,True,0.43946092705794265
+CRITIC-EDAS,reference_deviation,False,0.5605390729420573
