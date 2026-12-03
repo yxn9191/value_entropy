@@ -88,7 +88,7 @@ def run_one(seed,condition,steps,output):
                     model.step()
                     if {str(a.unique_id) for a in model.all_agents}!=initial_ids or any(a.done for a in model.all_agents):
                         raise RuntimeError('Closed-cohort technical invariant failed; retain and report this run')
-                row=prior.extract(model,run_id,seed,condition,steps,directory)
+                row=prior.extract(model,run_id,seed,{k:v for k,v in condition.items() if k!='population'},steps,directory)
                 np.testing.assert_allclose(row['current_booked_revenue'],row['booked_revenue'],rtol=1e-12)
                 np.testing.assert_allclose(row['current_booked_cost'],row['booked_cost'],rtol=1e-12)
                 row.update(closed_cohort=True,initial_provider_count=len(initial_ids),
