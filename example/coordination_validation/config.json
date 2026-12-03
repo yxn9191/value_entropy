@@ -1,0 +1,136 @@
+{
+  "design": "external_coordination_business_layer_exploration",
+  "population": 100,
+  "steps": 300,
+  "seeds": [
+    10300,
+    10301,
+    10302,
+    10303,
+    10304
+  ],
+  "smoke_seeds": [
+    10290
+  ],
+  "conditions": [
+    {
+      "degree": 4,
+      "demand": 0.5,
+      "resource_scale": 100.0,
+      "arrival_profile": "uniform",
+      "budget_mode": "unique_orders",
+      "cooperation_share": 0.1,
+      "role_layout": "mixed"
+    },
+    {
+      "degree": 4,
+      "demand": 0.5,
+      "resource_scale": 100.0,
+      "arrival_profile": "uniform",
+      "budget_mode": "unique_orders",
+      "cooperation_share": 0.1,
+      "role_layout": "random"
+    },
+    {
+      "degree": 4,
+      "demand": 0.5,
+      "resource_scale": 100.0,
+      "arrival_profile": "uniform",
+      "budget_mode": "unique_orders",
+      "cooperation_share": 0.1,
+      "role_layout": "segregated"
+    },
+    {
+      "degree": 4,
+      "demand": 0.5,
+      "resource_scale": 100.0,
+      "arrival_profile": "uniform",
+      "budget_mode": "unique_orders",
+      "cooperation_share": 0.4,
+      "role_layout": "mixed"
+    },
+    {
+      "degree": 4,
+      "demand": 0.5,
+      "resource_scale": 100.0,
+      "arrival_profile": "uniform",
+      "budget_mode": "unique_orders",
+      "cooperation_share": 0.4,
+      "role_layout": "random"
+    },
+    {
+      "degree": 4,
+      "demand": 0.5,
+      "resource_scale": 100.0,
+      "arrival_profile": "uniform",
+      "budget_mode": "unique_orders",
+      "cooperation_share": 0.4,
+      "role_layout": "segregated"
+    },
+    {
+      "degree": 4,
+      "demand": 0.5,
+      "resource_scale": 100.0,
+      "arrival_profile": "uniform",
+      "budget_mode": "unique_orders",
+      "cooperation_share": 0.7,
+      "role_layout": "mixed"
+    },
+    {
+      "degree": 4,
+      "demand": 0.5,
+      "resource_scale": 100.0,
+      "arrival_profile": "uniform",
+      "budget_mode": "unique_orders",
+      "cooperation_share": 0.7,
+      "role_layout": "random"
+    },
+    {
+      "degree": 4,
+      "demand": 0.5,
+      "resource_scale": 100.0,
+      "arrival_profile": "uniform",
+      "budget_mode": "unique_orders",
+      "cooperation_share": 0.7,
+      "role_layout": "segregated"
+    }
+  ],
+  "primary_target": "TCR",
+  "primary_information_regime": "financial_plus_H",
+  "fairness_regimes": [
+    "financial_only",
+    "financial_plus_H",
+    "financial_plus_reference_deviation",
+    "whole_system_realized_plus_H"
+  ],
+  "bootstrap_replicates": 1000,
+  "bootstrap_seed": 29004,
+  "productivity_pair_threshold": 0.05,
+  "primary_pairing": "Exploratory matched seeds, all three layouts; do not select winner by ranking",
+  "fixed_before_results": [
+    "All45 runs across5 fresh seed clusters retained",
+    "All3 collaboration-demand shares and3 role layouts retained",
+    "Coordination reads only physical completion times, participant IDs and graph distances",
+    "8 transmission lanes and4 final coordinators, tick cost10, fixed independently of score rankings",
+    "All3 existing Ui partitions and all3 financial/shared-P information bases retained",
+    "Production and final-delivery indicators reported separately; provider policy has no final-delivery feedback"
+  ],
+  "target_ranking": "Hypothesis only, never an inclusion or tuning criterion",
+  "limitations": [
+    "Restricted no-attrition setting, not representative of all ecosystems",
+    "Original six bins at N100 cannot reach both sides of reference",
+    "Task monetary value and unweighted task counts remain different objectives",
+    "Booking Ui omits some idle cash costs; UTC is auxiliary",
+    "Earlier natural_v1 negative results remain part of evidence"
+  ],
+  "platform_change": "Previously authorized unique-order counter unchanged",
+  "cache_note": "Static-distance and exact utility caches must match uncached technical controls",
+  "acceptance": "Technical cardinality and ledger validity; all20 new seed blocks and all6 conditions retained regardless of method ranks",
+  "coordination": {
+    "link_lanes": 8,
+    "coordinators": 4,
+    "tick_cost": 10.0,
+    "completion_rule": "final delivery strictly before300",
+    "provider_feedback": false
+  }
+}
