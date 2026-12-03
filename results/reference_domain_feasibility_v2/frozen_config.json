@@ -1,0 +1,110 @@
+{
+  "design": "reference_domain_N8",
+  "population": 8,
+  "steps": 300,
+  "seeds": [
+    9400,
+    9401,
+    9402,
+    9403,
+    9404,
+    9405,
+    9406,
+    9407,
+    9408,
+    9409,
+    9410,
+    9411,
+    9412,
+    9413,
+    9414,
+    9415,
+    9416,
+    9417,
+    9418,
+    9419
+  ],
+  "smoke_seeds": [
+    9399
+  ],
+  "conditions": [
+    {
+      "population": 8,
+      "degree": 2,
+      "demand": 0.5,
+      "resource_scale": 100.0,
+      "arrival_profile": "native_bursts"
+    },
+    {
+      "population": 8,
+      "degree": 2,
+      "demand": 0.5,
+      "resource_scale": 100.0,
+      "arrival_profile": "uniform"
+    },
+    {
+      "population": 8,
+      "degree": 4,
+      "demand": 0.5,
+      "resource_scale": 100.0,
+      "arrival_profile": "native_bursts"
+    },
+    {
+      "population": 8,
+      "degree": 4,
+      "demand": 0.5,
+      "resource_scale": 100.0,
+      "arrival_profile": "uniform"
+    },
+    {
+      "population": 8,
+      "degree": 6,
+      "demand": 0.5,
+      "resource_scale": 100.0,
+      "arrival_profile": "native_bursts"
+    },
+    {
+      "population": 8,
+      "degree": 6,
+      "demand": 0.5,
+      "resource_scale": 100.0,
+      "arrival_profile": "uniform"
+    }
+  ],
+  "primary_target": "TCR",
+  "primary_information_regime": "financial_plus_H",
+  "fairness_regimes": [
+    "financial_only",
+    "financial_plus_H",
+    "financial_plus_reference_deviation",
+    "whole_system_realized_plus_H"
+  ],
+  "bootstrap_replicates": 2000,
+  "bootstrap_seed": 28003,
+  "productivity_pair_threshold": 0.05,
+  "primary_pairing": "Same seed and same arrival profile; P relative difference<=5%; VE differs",
+  "fixed_before_results": [
+    "Same320 tasks per seed, sampled systematically from native pool, per-capita budget40",
+    "Original8 providers retained every step; initial stocks10000..20000",
+    "Unchanged300-step window, original Ui gamma1, six bins and VE H0=0.884",
+    "No policy training or evaluation feedback to actors",
+    "All new seeds and all six conditions retained, including unfavorable results"
+  ],
+  "target_ranking": "Hypothesis only, never an inclusion or tuning criterion",
+  "limitations": [
+    "Only a small fixed-cohort simulation domain",
+    "Pilot is separate from20 new holdout seeds and is never pooled into inference",
+    "Original individual utility and six bins remain unchanged",
+    "No imposed cost or outcome formula references entropy or evaluation scores"
+  ],
+  "feasibility_seeds": [
+    9300,
+    9301,
+    9302,
+    9303,
+    9304
+  ],
+  "task_budget": 320,
+  "feasibility_rule": "At least2 distinct seeds with H<Hbest and at least2 distinct seeds with H>Hbest; all15 pilot runs retained; no score-outcome correlations inspected",
+  "population_justification": "N8 previously authorized; Hbest1.5<log2(6), unlike N100. Feasible geometry does not guarantee empirical coverage."
+}

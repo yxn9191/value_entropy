@@ -1,0 +1,5 @@
+# Observation-resolution sensitivity
+
+Native six bins are the original implementation. Half-width and quarter-width bands are explicitly different observation configurations, applied to the same individual Ui values and physical run IDs. Ui, P, original VE equation, H0, reference formula, prices, policy and outcomes are unchanged. Every method receives the same H within each observation version. All versions and the reference-deviation information controls are reported. No version is selected as a winner or renamed as the original implementation.
+
+This outcome-blind diagnostic was specified after seeing coarse utility-bin information loss, not from evaluator/target correlations. It is exploratory, and observations at different resolutions are not independent simulations. Paired whole-seed uncertainty and approximate Bonferroni percentile bounds for all12 incremental comparisons are provided. A favorable measurement version requires independent operational justification and replication before strong thesis claims.

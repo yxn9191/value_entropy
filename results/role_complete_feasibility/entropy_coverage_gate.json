@@ -1,0 +1,16 @@
+{
+  "status": "coverage_gate_not_met",
+  "pilot_runs": 15,
+  "seeds": 5,
+  "H_min": 0.954434002924965,
+  "H_max": 1.0,
+  "H_best": 1.5,
+  "below_reference_count": 15,
+  "above_reference_count": 0,
+  "below_reference_seeds": 5,
+  "above_reference_seeds": 0,
+  "roles_complete_every_run": true,
+  "graphs_connected_every_run": true,
+  "method_outcome_correlations_computed": false,
+  "stop_if_not_passed": true
+}

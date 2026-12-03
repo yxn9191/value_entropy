@@ -1,0 +1,43 @@
+      method        measurement                             regime       ACT       TCR       UTC
+      Linear    native_six_bins                   financial_plus_H  0.613070 -0.607565 -0.087645
+     Shannon    native_six_bins                   financial_plus_H -0.493228  0.500432 -0.051730
+   Shannon-P    native_six_bins                   financial_plus_H  0.545649 -0.510572 -0.191555
+  EWM-TOPSIS    native_six_bins                   financial_plus_H  0.824418 -0.934961 -0.415973
+MEREC-CoCoSo    native_six_bins                   financial_plus_H  0.809855 -0.935802 -0.408584
+ CRITIC-EDAS    native_six_bins                   financial_plus_H  0.821140 -0.950092 -0.417300
+        Ours    native_six_bins                   financial_plus_H  0.593375 -0.583672 -0.126648
+      Linear    native_six_bins financial_plus_reference_deviation  0.613070 -0.607565 -0.087645
+     Shannon    native_six_bins financial_plus_reference_deviation -0.493228  0.500432 -0.051730
+   Shannon-P    native_six_bins financial_plus_reference_deviation  0.545649 -0.510572 -0.191555
+  EWM-TOPSIS    native_six_bins financial_plus_reference_deviation  0.824418 -0.934961 -0.415973
+MEREC-CoCoSo    native_six_bins financial_plus_reference_deviation  0.818717 -0.942025 -0.419286
+ CRITIC-EDAS    native_six_bins financial_plus_reference_deviation  0.820918 -0.949800 -0.416821
+        Ours    native_six_bins financial_plus_reference_deviation  0.593375 -0.583672 -0.126648
+      Linear    half_width_bins                   financial_plus_H  0.613070 -0.607565 -0.087645
+     Shannon    half_width_bins                   financial_plus_H -0.497694  0.503366 -0.046837
+   Shannon-P    half_width_bins                   financial_plus_H  0.590854 -0.589045 -0.131516
+  EWM-TOPSIS    half_width_bins                   financial_plus_H  0.810417 -0.928096 -0.409174
+MEREC-CoCoSo    half_width_bins                   financial_plus_H  0.833954 -0.953516 -0.443100
+ CRITIC-EDAS    half_width_bins                   financial_plus_H  0.847719 -0.962924 -0.448219
+        Ours    half_width_bins                   financial_plus_H  0.601146 -0.600091 -0.121738
+      Linear    half_width_bins financial_plus_reference_deviation  0.613070 -0.607565 -0.087645
+     Shannon    half_width_bins financial_plus_reference_deviation -0.497694  0.503366 -0.046837
+   Shannon-P    half_width_bins financial_plus_reference_deviation  0.590854 -0.589045 -0.131516
+  EWM-TOPSIS    half_width_bins financial_plus_reference_deviation  0.810417 -0.928096 -0.409174
+MEREC-CoCoSo    half_width_bins financial_plus_reference_deviation  0.785506 -0.916882 -0.385603
+ CRITIC-EDAS    half_width_bins financial_plus_reference_deviation  0.781811 -0.923696 -0.376908
+        Ours    half_width_bins financial_plus_reference_deviation  0.601146 -0.600091 -0.121738
+      Linear quarter_width_bins                   financial_plus_H  0.613070 -0.607565 -0.087645
+     Shannon quarter_width_bins                   financial_plus_H -0.423432  0.410013 -0.060268
+   Shannon-P quarter_width_bins                   financial_plus_H  0.608508 -0.612235 -0.117182
+  EWM-TOPSIS quarter_width_bins                   financial_plus_H  0.764352 -0.893660 -0.358469
+MEREC-CoCoSo quarter_width_bins                   financial_plus_H  0.830203 -0.951262 -0.431655
+ CRITIC-EDAS quarter_width_bins                   financial_plus_H  0.857164 -0.965816 -0.457157
+        Ours quarter_width_bins                   financial_plus_H  0.609910 -0.608224 -0.078721
+      Linear quarter_width_bins financial_plus_reference_deviation  0.613070 -0.607565 -0.087645
+     Shannon quarter_width_bins financial_plus_reference_deviation -0.423432  0.410013 -0.060268
+   Shannon-P quarter_width_bins financial_plus_reference_deviation  0.608508 -0.612235 -0.117182
+  EWM-TOPSIS quarter_width_bins financial_plus_reference_deviation  0.774026 -0.866393 -0.307070
+MEREC-CoCoSo quarter_width_bins financial_plus_reference_deviation  0.636822 -0.702099 -0.114195
+ CRITIC-EDAS quarter_width_bins financial_plus_reference_deviation  0.632252 -0.701053 -0.121536
+        Ours quarter_width_bins financial_plus_reference_deviation  0.609910 -0.608224 -0.078721

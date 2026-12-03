@@ -1,0 +1,14 @@
+{
+  "status": "coverage_gate_not_met",
+  "all_runs_retained": true,
+  "formal_holdout_started": false,
+  "method_outcome_correlations_computed": false,
+  "H_unique": 2,
+  "H_min": 0.954434002924965,
+  "H_max": 1.0,
+  "maximum_occupied_bins": 2,
+  "minimum_distinct_utilities": 8,
+  "maximum_distinct_utilities": 8,
+  "VE_max_over_min": 1.0308434301550562,
+  "bounded_N8_extension_stopped": true
+}

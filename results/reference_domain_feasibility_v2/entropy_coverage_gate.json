@@ -1,0 +1,17 @@
+{
+  "status": "coverage_gate_not_met",
+  "pilot_runs": 15,
+  "independent_pilot_seeds": 5,
+  "below_reference_count": 12,
+  "above_reference_count": 3,
+  "below_reference_seeds": 4,
+  "above_reference_seeds": 1,
+  "H_min": 0.954434002924965,
+  "H_max": 2.25,
+  "H_best": 1.5,
+  "method_outcome_correlations_computed": false,
+  "all_pilot_runs_retained": true,
+  "rule": "At least2 independent seeds below and at least2 above; unchanged from frozen config",
+  "no_parameter_or_scene_adjustment_after_gate": true,
+  "gate_source_sha256": "cd0e41a0c7f584770e451c894522b7e487762a1a8d44958a49d28bdd0fcb1485"
+}

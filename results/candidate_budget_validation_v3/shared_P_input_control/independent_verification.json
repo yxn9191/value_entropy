@@ -1,0 +1,97 @@
+{
+  "status": "passed",
+  "formula_checks": 18,
+  "point_correlation_checks": 126,
+  "checks": [
+    {
+      "configuration": "shared_P_input_control/half_width_bins/P_plus_H",
+      "method": "EWM-TOPSIS",
+      "maximum_error": 3.3306690738754696e-15
+    },
+    {
+      "configuration": "shared_P_input_control/half_width_bins/P_plus_H",
+      "method": "MEREC-CoCoSo",
+      "maximum_error": 1.7763568394002505e-15
+    },
+    {
+      "configuration": "shared_P_input_control/half_width_bins/P_plus_H",
+      "method": "CRITIC-EDAS",
+      "maximum_error": 2.220446049250313e-16
+    },
+    {
+      "configuration": "shared_P_input_control/half_width_bins/P_plus_reference_deviation",
+      "method": "EWM-TOPSIS",
+      "maximum_error": 3.6637359812630166e-15
+    },
+    {
+      "configuration": "shared_P_input_control/half_width_bins/P_plus_reference_deviation",
+      "method": "MEREC-CoCoSo",
+      "maximum_error": 1.1102230246251565e-15
+    },
+    {
+      "configuration": "shared_P_input_control/half_width_bins/P_plus_reference_deviation",
+      "method": "CRITIC-EDAS",
+      "maximum_error": 3.3306690738754696e-16
+    },
+    {
+      "configuration": "shared_P_input_control/native_six_bins/P_plus_H",
+      "method": "EWM-TOPSIS",
+      "maximum_error": 1.3322676295501878e-15
+    },
+    {
+      "configuration": "shared_P_input_control/native_six_bins/P_plus_H",
+      "method": "MEREC-CoCoSo",
+      "maximum_error": 3.1086244689504383e-15
+    },
+    {
+      "configuration": "shared_P_input_control/native_six_bins/P_plus_H",
+      "method": "CRITIC-EDAS",
+      "maximum_error": 3.3306690738754696e-16
+    },
+    {
+      "configuration": "shared_P_input_control/native_six_bins/P_plus_reference_deviation",
+      "method": "EWM-TOPSIS",
+      "maximum_error": 1.3322676295501878e-15
+    },
+    {
+      "configuration": "shared_P_input_control/native_six_bins/P_plus_reference_deviation",
+      "method": "MEREC-CoCoSo",
+      "maximum_error": 1.7763568394002505e-15
+    },
+    {
+      "configuration": "shared_P_input_control/native_six_bins/P_plus_reference_deviation",
+      "method": "CRITIC-EDAS",
+      "maximum_error": 3.885780586188048e-16
+    },
+    {
+      "configuration": "shared_P_input_control/quarter_width_bins/P_plus_H",
+      "method": "EWM-TOPSIS",
+      "maximum_error": 9.992007221626409e-16
+    },
+    {
+      "configuration": "shared_P_input_control/quarter_width_bins/P_plus_H",
+      "method": "MEREC-CoCoSo",
+      "maximum_error": 3.552713678800501e-15
+    },
+    {
+      "configuration": "shared_P_input_control/quarter_width_bins/P_plus_H",
+      "method": "CRITIC-EDAS",
+      "maximum_error": 2.220446049250313e-16
+    },
+    {
+      "configuration": "shared_P_input_control/quarter_width_bins/P_plus_reference_deviation",
+      "method": "EWM-TOPSIS",
+      "maximum_error": 1.5543122344752192e-15
+    },
+    {
+      "configuration": "shared_P_input_control/quarter_width_bins/P_plus_reference_deviation",
+      "method": "MEREC-CoCoSo",
+      "maximum_error": 2.6645352591003757e-15
+    },
+    {
+      "configuration": "shared_P_input_control/quarter_width_bins/P_plus_reference_deviation",
+      "method": "CRITIC-EDAS",
+      "maximum_error": 4.440892098500626e-16
+    }
+  ]
+}

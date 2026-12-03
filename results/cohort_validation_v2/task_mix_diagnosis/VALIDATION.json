@@ -1,0 +1,10 @@
+{
+  "status": "passed",
+  "sample_count": 120,
+  "original_TCR_reproduced": true,
+  "original_primary_table_unchanged": true,
+  "all_seven_types_reported": true,
+  "post_hoc_diagnostic": true,
+  "not_independent_value_label": "Task bonus also generates financial evaluator inputs",
+  "source_sha256": "2a990ab472108d901fb54b723fb35715253426dfd71cdaee380eafa74a854df0"
+}

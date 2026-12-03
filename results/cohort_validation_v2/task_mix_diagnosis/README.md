@@ -1,0 +1,3 @@
+# Task-mix and goal alignment diagnosis
+
+All original primary TCR results remain unchanged. This post-hoc diagnostic reports all seven task types, component-weighted completion and nominal-value-weighted completion. Neither auxiliary metric is substituted for primary unweighted TCR. Value completion shares task bonuses with financial inputs and cannot serve as an independent proof of validity. Higher monetary profit and higher unweighted fulfilled-order counts are different objectives when the completed service mix changes; conditional type results are exploratory, not a selected favorable main table.

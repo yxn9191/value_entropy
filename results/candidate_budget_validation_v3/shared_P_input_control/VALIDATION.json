@@ -1,0 +1,10 @@
+{
+  "status": "complete",
+  "run_count": 120,
+  "seed_clusters": 20,
+  "all_measurements_and_bases_retained": true,
+  "post_hoc_fairness_sensitivity": true,
+  "unchanged_original_primary": true,
+  "bootstrap": "Fixed global scores, same2000 whole-seed draws as primary",
+  "source_sha256": "281cc7847c5fbdd0e44165649c24f6f9877f3346135609995fba06ecb637739e"
+}

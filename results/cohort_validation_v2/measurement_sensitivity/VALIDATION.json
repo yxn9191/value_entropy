@@ -1,0 +1,10 @@
+{
+  "status": "passed",
+  "sample_count": 120,
+  "seed_clusters": 20,
+  "original_implementation_preserved": true,
+  "all_variants_reported": true,
+  "interpretation": "Exploratory observation variants, not original-model replacements",
+  "plan_sha256": "ad194f4f3b4f4168f78b06cbc0ef2d80c4d37c31144f25dcda8d40241d2d1fbd",
+  "analysis_source_sha256": "7b5d2e63a59ce3f4615a32dbd667739c5ff15d3279ffa43cb7249c93bec679ba"
+}

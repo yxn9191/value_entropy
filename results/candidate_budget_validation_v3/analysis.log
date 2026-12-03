@@ -1,0 +1,13 @@
+Analyzing financial_only
+Analyzing financial_plus_H
+Analyzing financial_plus_reference_deviation
+Analyzing whole_system_realized_plus_H
+target             ACT       TCR       UTC
+method                                    
+Linear        0.795118  0.741976  0.809362
+Shannon      -0.723738 -0.762050 -0.810106
+Shannon-P     0.804361  0.662996  0.735739
+EWM-TOPSIS   -0.582353 -0.848680 -0.876603
+MEREC-CoCoSo  0.422821 -0.466884 -0.368401
+CRITIC-EDAS  -0.415265 -0.927865 -0.902333
+Ours          0.801903  0.720484  0.791034

@@ -1,0 +1,17 @@
+{
+  "status": "passed",
+  "run_count": 120,
+  "seed_clusters": 20,
+  "arrivals_per_run": 4016,
+  "closed_cohort": true,
+  "history_retention_fraction": 1.0,
+  "independent_point_checks": 84,
+  "eligible_productivity_pairs": 20,
+  "H_min": 1.2896311032581504,
+  "H_max": 2.018623019655995,
+  "H_best": 3.321928094887362,
+  "below_reference": 120,
+  "above_reference": 0,
+  "original_source_and_frozen_implementation_unchanged": true,
+  "claims": "Restricted fixed-demand-volume closed-cohort evidence; no desired ranking is assumed"
+}

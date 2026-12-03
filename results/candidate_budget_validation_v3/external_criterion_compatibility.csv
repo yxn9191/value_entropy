@@ -1,0 +1,4 @@
+study,TCR_vs_negative_ACT_rho,upper_bound_on_minimum_joint_rho,necessary_metric_correlation_for_both_085
+natural_validation_v1,0.5172985691808658,0.8710047557794578,0.44499999999999984
+cohort_validation_v2,-0.8613294599709852,0.26331591295344725,0.44499999999999984
+candidate_budget_validation_v3,0.4455382971247487,0.8501583079417471,0.44499999999999984

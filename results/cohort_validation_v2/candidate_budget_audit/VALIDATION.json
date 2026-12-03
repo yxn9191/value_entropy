@@ -1,0 +1,7 @@
+{
+  "status": "passed",
+  "source_sha256": "c49870a6a58368ee7755658ad2a1ab05225006f92c2b8c2ee1bbc95261848b47",
+  "changed_original_source": false,
+  "semantic_reference_only": true,
+  "requires_M_meaning_clarification": true
+}

@@ -1,0 +1,16 @@
+method,criterion,benefit,weight
+EWM-TOPSIS,current_booked_revenue,True,0.16577755560271903
+EWM-TOPSIS,current_booked_processing,False,0.1451286646266756
+EWM-TOPSIS,current_booked_movement,False,0.26913051748246897
+EWM-TOPSIS,current_booked_operating,False,0.2555965374110424
+EWM-TOPSIS,H,True,0.16436672487709403
+MEREC-CoCoSo,current_booked_revenue,True,0.2014708556914414
+MEREC-CoCoSo,current_booked_processing,False,0.12234794728053858
+MEREC-CoCoSo,current_booked_movement,False,0.4494300861823311
+MEREC-CoCoSo,current_booked_operating,False,0.1780167120312824
+MEREC-CoCoSo,H,True,0.04873439881440657
+CRITIC-EDAS,current_booked_revenue,True,0.2436864722086011
+CRITIC-EDAS,current_booked_processing,False,0.14264494514360143
+CRITIC-EDAS,current_booked_movement,False,0.2105994502876331
+CRITIC-EDAS,current_booked_operating,False,0.20391773269069727
+CRITIC-EDAS,H,True,0.19915139966946704

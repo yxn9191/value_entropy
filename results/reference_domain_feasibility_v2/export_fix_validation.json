@@ -1,0 +1,9 @@
+{
+  "status": "passed",
+  "planned_cases_repeated": 15,
+  "raw_tables_compared": 90,
+  "all_values_exactly_equal": true,
+  "only_export_population_keyword_changed": true,
+  "first_failed_evidence_preserved": true,
+  "score_outcome_correlations_computed": false
+}

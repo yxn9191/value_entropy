@@ -1,0 +1,15 @@
+{
+  "status": "passed",
+  "run_count": 120,
+  "seed_clusters": 20,
+  "independent_point_checks": 84,
+  "independently_checked_bootstrap_regimes": 4,
+  "replicates_per_regime": 2000,
+  "independent_composite_checks": 12,
+  "maximum_composite_error": 5.662137425588298e-15,
+  "unique_physical_journal_hashes": 120,
+  "no_attrition": true,
+  "history_retention_fraction": 1.0,
+  "same_task_catalog_per_seed": true,
+  "verification_source_sha256": "4b0f0a271523873a74a068fd5fefff6ce78e37f4a892a80faaf3100ca7b2625e"
+}
