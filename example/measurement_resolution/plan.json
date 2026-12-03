@@ -1,0 +1,34 @@
+{
+  "kind": "outcome_blind_exploratory_measurement_sensitivity",
+  "registered_utc": "2026-12-03T03:48:15.203827+00:00",
+  "primary_table_already_present": true,
+  "calibration": "Role-complete N8 pilot had eight unique Ui values but only two occupied native bins, H0.954..1.000; no pilot score-outcome correlations inspected",
+  "interpretation": "Measurement variants, not unchanged original public implementation and not confirmatory replacement of its primary cohort",
+  "variants": [
+    {
+      "name": "native_six_bins",
+      "relative_band_width": 1.0
+    },
+    {
+      "name": "half_width_bins",
+      "relative_band_width": 0.5
+    },
+    {
+      "name": "quarter_width_bins",
+      "relative_band_width": 0.25
+    }
+  ],
+  "boundaries": "Nested fixed equal bands between relative Ui/mean=-1 and3; same two outer tails; no fitted quantiles or target-based boundaries",
+  "preserved": "Identical Ui, original gamma, VE equation H0.884 and Hbest(N), original P, task records, policy and all120 run IDs",
+  "information_controls": [
+    "financial_plus_H",
+    "financial_plus_reference_deviation"
+  ],
+  "primary_method_scores": "Each method shares the same new H and original financial inputs within each observation version",
+  "report_all_variants": true,
+  "select_best_variant": false,
+  "new_N8_runs": false,
+  "simultaneous_family": "2 new widths x2 primary targets(TCR, negative ACT) x3 comparisons(Linear, same-width Shannon-P, native Ours)=12",
+  "interval": "Whole20-seed paired bootstrap,2000 draws; report marginal95% and approximate Bonferroni percentile bounds for all12 hypotheses",
+  "forbidden": "No outcomes or noise manufactured; no weights/thresholds/variants adjusted after correlations; no favorable scene/sample screening"
+}
