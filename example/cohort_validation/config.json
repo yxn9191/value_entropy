@@ -1,0 +1,95 @@
+{
+  "design": "fixed_volume_closed_cohort_v2",
+  "population": 100,
+  "steps": 300,
+  "seeds": [
+    9200,
+    9201,
+    9202,
+    9203,
+    9204,
+    9205,
+    9206,
+    9207,
+    9208,
+    9209,
+    9210,
+    9211,
+    9212,
+    9213,
+    9214,
+    9215,
+    9216,
+    9217,
+    9218,
+    9219
+  ],
+  "smoke_seeds": [
+    9101
+  ],
+  "conditions": [
+    {
+      "degree": 2,
+      "demand": 0.5,
+      "resource_scale": 100.0,
+      "arrival_profile": "native_bursts"
+    },
+    {
+      "degree": 2,
+      "demand": 0.5,
+      "resource_scale": 100.0,
+      "arrival_profile": "uniform"
+    },
+    {
+      "degree": 8,
+      "demand": 0.5,
+      "resource_scale": 100.0,
+      "arrival_profile": "native_bursts"
+    },
+    {
+      "degree": 8,
+      "demand": 0.5,
+      "resource_scale": 100.0,
+      "arrival_profile": "uniform"
+    },
+    {
+      "degree": 24,
+      "demand": 0.5,
+      "resource_scale": 100.0,
+      "arrival_profile": "native_bursts"
+    },
+    {
+      "degree": 24,
+      "demand": 0.5,
+      "resource_scale": 100.0,
+      "arrival_profile": "uniform"
+    }
+  ],
+  "primary_target": "TCR",
+  "primary_information_regime": "financial_plus_H",
+  "fairness_regimes": [
+    "financial_only",
+    "financial_plus_H",
+    "financial_plus_reference_deviation",
+    "whole_system_realized_plus_H"
+  ],
+  "bootstrap_replicates": 2000,
+  "bootstrap_seed": 27003,
+  "productivity_pair_threshold": 0.05,
+  "primary_pairing": "Same seed and same arrival profile; P relative difference<=5%; VE differs",
+  "fixed_before_results": [
+    "Same4016 tasks and identical task catalog per seed across all conditions",
+    "Original100 providers retained at every step; endowment10000..20000, unchanged bankruptcy rule",
+    "Unchanged300-step window, original Ui gamma1, six bins and VE H0=0.884",
+    "No policy training or evaluation feedback to actors",
+    "All new seeds and all six conditions retained, including unfavorable results"
+  ],
+  "target_ranking": "Hypothesis only, never an inclusion or tuning criterion",
+  "limitations": [
+    "Restricted no-attrition setting, not representative of all ecosystems",
+    "Original six bins at N100 cannot reach both sides of reference",
+    "Task monetary value and unweighted task counts remain different objectives",
+    "Booking Ui omits some idle cash costs; UTC is auxiliary",
+    "Earlier natural_v1 negative results remain part of evidence"
+  ]
+}

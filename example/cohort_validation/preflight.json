@@ -1,0 +1,15 @@
+{
+  "status": "passed",
+  "full_length_runs": 2,
+  "smoke_seed": 9101,
+  "steps": 300,
+  "arrivals_per_run": 4016,
+  "ever_providers_per_run": 100,
+  "endpoint_population_equals_initial_every_step": true,
+  "same_catalog_across_profiles_and_graphs": true,
+  "all_booked_history_retained": true,
+  "independent_journal_checks": 2,
+  "correlations_computed": false,
+  "minimum_final_energy": 7485.241686897581,
+  "full_logs": "/private/tmp/cohort-v2-smoke"
+}
