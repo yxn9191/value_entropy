@@ -111,6 +111,14 @@ def main():
                     if method!='Ours':
                         v=boot[:,-1,j]-boot[:,i,j];v=v[np.isfinite(v)];lo,hi=np.quantile(v,[.025,.975]) if len(v) else [np.nan,np.nan]
                         diffall.append(dict(measurement=label,basis=basis,target=target,comparison='Ours - '+method,delta_rho=point[-1,j]-point[i,j],ci_low=lo,ci_high=hi))
+            strata=[]
+            for factor in ['cooperation_share','role_layout']:
+                for level,group in runs.groupby(factor):
+                    ix=group.index.to_numpy();pt=prior.rho(x[ix],y[ix])
+                    for i,method in enumerate(prior.METHODS):
+                        for j,target in enumerate(prior.TARGETS):
+                            strata.append(dict(factor=factor,level=level,method=method,target=target,rho=pt[i,j],n=len(ix),exploratory=True))
+            pd.DataFrame(strata).to_csv(dest/'all_strata_correlations.csv',index=False)
             pd.DataFrame(statsall[-21:]).to_csv(dest/'statistics.csv',index=False)
             pd.DataFrame(diffall[-18:]).to_csv(dest/'paired_differences.csv',index=False)
             table=pd.DataFrame(point,index=prior.METHODS,columns=prior.TARGETS);table.index.name='method';table.to_csv(dest/'comparison.csv')
