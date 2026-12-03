@@ -1,0 +1,6 @@
+hypothesis,status,evidence,limitation
+Ours exceeds Linear on primary TCR,not_supported,"v3 rho0.720484 vs0.741976; paired delta95% CI[-0.035604,-0.007757]","Restricted scenario, no universal rejection"
+Ours exceeds Shannon-P,partially_supported,v3 positive TCR/UTC differences; ACT interval crosses0,Native samples all below reference; cannot validate nonmonotonic mechanism
+Ours distinguishes near-productivity systems better,not_supported,v3 cross-seed native TCR accuracy0.519231 vs Linear0.569231; uncertainty overlaps0 difference,"Exploratory demand matching, residual confounding and shared endpoints"
+Ours is competitive with external composite baselines,input_dependent,Large gaps on raw financial inputs shrink under shared P/H; native MEREC TCR0.720272,Cannot attribute raw-input ranking to aggregation formula alone
+Ours first on every target,not_required,Not a success criterion,Must not optimize experiment selection for this outcome

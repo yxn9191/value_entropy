@@ -1,0 +1,17 @@
+{
+  "status": "passed",
+  "checks": [
+    {
+      "dataset": "candidate_budget_v3",
+      "independent_pair_enumeration_passed": true,
+      "pair_count": 265,
+      "independent_point_accuracy_checks": 126
+    },
+    {
+      "dataset": "cohort_v2",
+      "independent_pair_enumeration_passed": true,
+      "pair_count": 502,
+      "independent_point_accuracy_checks": 126
+    }
+  ]
+}

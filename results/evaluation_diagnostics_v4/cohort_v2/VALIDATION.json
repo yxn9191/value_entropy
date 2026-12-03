@@ -1,0 +1,16 @@
+{
+  "status": "passed",
+  "run_count": 120,
+  "seed_clusters": 20,
+  "all_measurements_retained": true,
+  "physical_runs_changed": false,
+  "new_simulations": 0,
+  "post_hoc": true,
+  "eligible_pair_counts": {
+    "cross_seed": 481,
+    "same_seed": 21
+  },
+  "maximum_cash_balance_error": 1.4551915228366852e-11,
+  "pending_reward_fraction_mean": 0.018804590152692705,
+  "interpretation": "Within-study mechanism diagnosis, not independent confirmation or scenario/model optimization"
+}

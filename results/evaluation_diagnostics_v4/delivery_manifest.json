@@ -1,0 +1,31 @@
+{
+  "status": "complete",
+  "source_commit": "447d2000eaf34679d044dff6b2175a6b7077da2a",
+  "existing_runs_audited": 240,
+  "new_simulations": 0,
+  "all_existing_partitions_reported": true,
+  "file_sha256": {
+    "REPORT.md": "fd1bcda8d62dc17eec0f9aeba5e47470aaf185dccc32b7188978d0fe90bf3f18",
+    "candidate_budget_v3/VALIDATION.json": "342dd1dfd4fa1ee78e8eb52a36838d2cf69e798248e71624064ee1e0fdc6902d",
+    "candidate_budget_v3/all_eligible_pairs.csv": "9c7cc61d66d72714df30a437fa1cadc44b80189e70ad05a4a67f887a9b1a13b8",
+    "candidate_budget_v3/all_pair_judgments.csv.gz": "dc8b122dfa205349f2638605c116648d0b3b55d76d740d5def0879db955c6bfb",
+    "candidate_budget_v3/bootstrap_seed_draws.csv": "dba85c2d3c5e63375fd817863357275650e09d61c299fbec8d15be9cdcd2433d",
+    "candidate_budget_v3/demand_composition.csv": "8af64df514b7b401db27107363ae014161526836e4310fb1d9fb4fa5dddcf57e",
+    "candidate_budget_v3/pair_accuracy.csv": "9dabbef3035141b77593eed67cab09744de3700af1beb2599bc8db3f25efa154",
+    "candidate_budget_v3/paired_accuracy_differences.csv": "ef68c398c052a871c945336d7ea7635b1510e1c3eb63be6fc360f5593d21d4ef",
+    "candidate_budget_v3/physical_reconciliation.csv": "ff504e92d7be7308eb6d4faf213da6d7966206ab29f0b54782b042d603c07857",
+    "candidate_budget_v3/protocol.json": "f8f3203a4eb68cd4fecdf9cddc41c1ee4b7084d98148e2f465b5431dc3386a64",
+    "cohort_v2/VALIDATION.json": "2498c651f93d3be9cdf2110c21992c6a924269d421984085173c3862aced4eee",
+    "cohort_v2/all_eligible_pairs.csv": "502b917fc3e8a44187dc626ddbd98b85999e31731af29757b0ba4e0fa9a3f117",
+    "cohort_v2/all_pair_judgments.csv.gz": "434870af841847974f9a48702b93a4cf1bc9be948f7e2be0619e3cbf6a347877",
+    "cohort_v2/bootstrap_seed_draws.csv": "ee1c80bd0840d4f82140870718f6a84d3d342402c2a97c45e1569f1c8abecfc4",
+    "cohort_v2/demand_composition.csv": "1eba1f1efeb6e520290116ea057e789d15078eb5f38181e81fbc24e4ddf28496",
+    "cohort_v2/pair_accuracy.csv": "2bbad90a0573c6e688f8e3bb84542a2a384356cb6db14fe034ef33572c44ead5",
+    "cohort_v2/paired_accuracy_differences.csv": "c0858f1e63ea7b45be8498184303a92e96b0709068552466ecf17f533e213206",
+    "cohort_v2/physical_reconciliation.csv": "f7c061181f7310ec997fb67bee7505e592d05a76e1f99348e03578b7b0c60655",
+    "cohort_v2/protocol.json": "f8f3203a4eb68cd4fecdf9cddc41c1ee4b7084d98148e2f465b5431dc3386a64",
+    "hypothesis_status.csv": "49288b228f4cef723f3f3fff69e00946b8d5ae54b8ae737eb78c889cfb250364",
+    "independent_verification.json": "506ac638be6b5d0e8b9ca5d98d66cfe0032ca2b00df4111be9de79afa65c8efc",
+    "initial_boundary_assumption.zip": "a5c21b64f314db48a6c064be42e87418fb648c2d94b767d4ac7bb49b021e37bb"
+  }
+}
