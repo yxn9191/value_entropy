@@ -1,0 +1,9 @@
+# Distinct-order candidate budget validation
+
+The public matching function increments k for every feasible provider-order relation although its comment names M as orders and N as providers. With M20,N10 and12 orders, a deterministic fixture yields7 candidates at3 eligible providers/order and2 at10 providers/order. The user delegated the semantic choice, and this separate variant adopts M as a distinct-order cap. Only k and its bound change; worker selection, original agent policy, learned weights, simplified constraints, Ui/gamma, six bins and VE formula remain unchanged. The original source and earlier results are preserved. This is a platform-mechanism variant, not an unchanged reproduction or evidence of Ours optimizing the ecosystem.
+
+All100 initial providers and4016 task arrivals are retained for300 steps. There are20 fresh seeds x3 graph degrees x2 arrival clocks. Every state is evaluated offline by the same seven methods, with all prespecified financial and entropy-information controls. No model ranking determines inclusion or parameters.
+
+Static integer graph distances and repeated per-step utility evaluations are cached for performance. A paired uncached-versus-cached technical run must reproduce raw business and utility tables before formal execution. Original endpoint utilities are independently extracted with the public function. Source code and trained assets remain hash-verified.
+
+Run `python -m example.candidate_budget_validation.run --config example/candidate_budget_validation/config.json --output FRESH_PATH --mode smoke --workers 2` before `--mode run --workers 4`. Technical control environment variables VE_CANDIDATE_BUDGET_MODE=legacy_pairs and VE_DISABLE_UTILITY_CACHE=1 permit an explicit old-counter/uncached control; formal runs use the fixed unique-order counter and exact cache. Prior cohort analysis applies to the same raw schema, and its native-six-bin primary is retained.

@@ -1,0 +1,104 @@
+{
+  "design": "distinct_order_budget_v3",
+  "population": 100,
+  "steps": 300,
+  "seeds": [
+    9800,
+    9801,
+    9802,
+    9803,
+    9804,
+    9805,
+    9806,
+    9807,
+    9808,
+    9809,
+    9810,
+    9811,
+    9812,
+    9813,
+    9814,
+    9815,
+    9816,
+    9817,
+    9818,
+    9819
+  ],
+  "smoke_seeds": [
+    9700
+  ],
+  "conditions": [
+    {
+      "degree": 2,
+      "demand": 0.5,
+      "resource_scale": 100.0,
+      "arrival_profile": "native_bursts",
+      "budget_mode": "unique_orders"
+    },
+    {
+      "degree": 2,
+      "demand": 0.5,
+      "resource_scale": 100.0,
+      "arrival_profile": "uniform",
+      "budget_mode": "unique_orders"
+    },
+    {
+      "degree": 8,
+      "demand": 0.5,
+      "resource_scale": 100.0,
+      "arrival_profile": "native_bursts",
+      "budget_mode": "unique_orders"
+    },
+    {
+      "degree": 8,
+      "demand": 0.5,
+      "resource_scale": 100.0,
+      "arrival_profile": "uniform",
+      "budget_mode": "unique_orders"
+    },
+    {
+      "degree": 24,
+      "demand": 0.5,
+      "resource_scale": 100.0,
+      "arrival_profile": "native_bursts",
+      "budget_mode": "unique_orders"
+    },
+    {
+      "degree": 24,
+      "demand": 0.5,
+      "resource_scale": 100.0,
+      "arrival_profile": "uniform",
+      "budget_mode": "unique_orders"
+    }
+  ],
+  "primary_target": "TCR",
+  "primary_information_regime": "financial_plus_H",
+  "fairness_regimes": [
+    "financial_only",
+    "financial_plus_H",
+    "financial_plus_reference_deviation",
+    "whole_system_realized_plus_H"
+  ],
+  "bootstrap_replicates": 2000,
+  "bootstrap_seed": 27003,
+  "productivity_pair_threshold": 0.05,
+  "primary_pairing": "Same seed and same arrival profile; P relative difference<=5%; VE differs",
+  "fixed_before_results": [
+    "Same4016 tasks and identical task catalog per seed across all conditions",
+    "Original100 providers retained at every step; endowment10000..20000, unchanged bankruptcy rule",
+    "Unchanged300-step window, original Ui gamma1, six bins and VE H0=0.884",
+    "No policy training or evaluation feedback to actors",
+    "All new seeds and all six conditions retained, including unfavorable results"
+  ],
+  "target_ranking": "Hypothesis only, never an inclusion or tuning criterion",
+  "limitations": [
+    "Restricted no-attrition setting, not representative of all ecosystems",
+    "Original six bins at N100 cannot reach both sides of reference",
+    "Task monetary value and unweighted task counts remain different objectives",
+    "Booking Ui omits some idle cash costs; UTC is auxiliary",
+    "Earlier natural_v1 negative results remain part of evidence"
+  ],
+  "platform_change": "User delegates M meaning; use M20 distinct orders as source comment, keep N10 worker selection logic unchanged",
+  "cache_note": "Static-distance and exact utility caches must match uncached technical controls",
+  "acceptance": "Technical cardinality and ledger validity; all20 new seed blocks and all6 conditions retained regardless of method ranks"
+}

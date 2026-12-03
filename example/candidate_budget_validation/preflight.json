@@ -1,0 +1,13 @@
+{
+  "status": "passed",
+  "control_cases": 2,
+  "raw_and_legacy_tables_exactly_equal": 18,
+  "cached_controls_match_uncached": true,
+  "repaired_full_length_cases": 2,
+  "repaired_physical_journal_checks": 2,
+  "all_targets_defined": true,
+  "orders_cap20_preserved": true,
+  "original_providers_preserved": true,
+  "method_correlations_computed": false,
+  "world_change": "Only distinct-order counter; original worker selection and policy untouched"
+}
