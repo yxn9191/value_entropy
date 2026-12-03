@@ -1,0 +1,120 @@
+{
+  "design": "role_complete_connected_N8",
+  "population": 8,
+  "steps": 300,
+  "seeds": [
+    9600,
+    9601,
+    9602,
+    9603,
+    9604,
+    9605,
+    9606,
+    9607,
+    9608,
+    9609,
+    9610,
+    9611,
+    9612,
+    9613,
+    9614,
+    9615,
+    9616,
+    9617,
+    9618,
+    9619
+  ],
+  "smoke_seeds": [
+    9599
+  ],
+  "conditions": [
+    {
+      "population": 8,
+      "degree": 2,
+      "demand": 0.5,
+      "resource_scale": 100.0,
+      "arrival_profile": "native_bursts",
+      "topology": "path"
+    },
+    {
+      "population": 8,
+      "degree": 2,
+      "demand": 0.5,
+      "resource_scale": 100.0,
+      "arrival_profile": "uniform",
+      "topology": "path"
+    },
+    {
+      "population": 8,
+      "degree": 2,
+      "demand": 0.5,
+      "resource_scale": 100.0,
+      "arrival_profile": "native_bursts",
+      "topology": "cycle"
+    },
+    {
+      "population": 8,
+      "degree": 2,
+      "demand": 0.5,
+      "resource_scale": 100.0,
+      "arrival_profile": "uniform",
+      "topology": "cycle"
+    },
+    {
+      "population": 8,
+      "degree": 2,
+      "demand": 0.5,
+      "resource_scale": 100.0,
+      "arrival_profile": "native_bursts",
+      "topology": "star"
+    },
+    {
+      "population": 8,
+      "degree": 2,
+      "demand": 0.5,
+      "resource_scale": 100.0,
+      "arrival_profile": "uniform",
+      "topology": "star"
+    }
+  ],
+  "primary_target": "TCR",
+  "primary_information_regime": "financial_plus_H",
+  "fairness_regimes": [
+    "financial_only",
+    "financial_plus_H",
+    "financial_plus_reference_deviation",
+    "whole_system_realized_plus_H"
+  ],
+  "bootstrap_replicates": 2000,
+  "bootstrap_seed": 29003,
+  "productivity_pair_threshold": 0.05,
+  "primary_pairing": "Same seed and same arrival profile; P relative difference<=5%; VE differs",
+  "fixed_before_results": [
+    "Same320 tasks per seed, sampled systematically from native pool, per-capita budget40",
+    "Original8 providers retained every step; initial stocks10000..20000",
+    "Unchanged300-step window, original Ui gamma1, six bins and VE H0=0.884",
+    "No policy training or evaluation feedback to actors",
+    "All new seeds and all six conditions retained, including unfavorable results",
+    "Role counts and graph families control capability availability, not evaluation entropy groups"
+  ],
+  "target_ranking": "Hypothesis only, never an inclusion or tuning criterion",
+  "limitations": [
+    "Only a small fixed-cohort simulation domain",
+    "Pilot is separate from20 new holdout seeds and is never pooled into inference",
+    "Original individual utility and six bins remain unchanged",
+    "No imposed cost or outcome formula references entropy or evaluation scores"
+  ],
+  "feasibility_seeds": [
+    9500,
+    9501,
+    9502,
+    9503,
+    9504
+  ],
+  "task_budget": 320,
+  "feasibility_rule": "At least2 distinct seeds with H<Hbest and at least2 distinct seeds with H>Hbest; all15 pilot runs retained; no score-outcome correlations inspected",
+  "population_justification": "N8 previously authorized; Hbest1.5<log2(6), unlike N100. Feasible geometry does not guarantee empirical coverage.",
+  "role_coverage": "Exactly3A3B2C, independently permuted across nodes per seed; other native attribute draws preserved",
+  "topology_control": "All three graph families connected; original distance, travel cost and cooperative processing rules unchanged",
+  "bounded_followup": "Single additional role-complete feasibility batch. Stop this N8 extension if the same independent-seed coverage gate fails. No bin/price/deadline or seed search after failure."
+}
