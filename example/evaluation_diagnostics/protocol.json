@@ -1,0 +1,17 @@
+{
+  "purpose": "Post-hoc implementation and complete-pair audit; not model selection",
+  "population": 100,
+  "relative_productivity_gap_max": 0.05,
+  "task_type_proportion_absolute_gap_max": 0.02,
+  "relative_mean_bonus_gap_max": 0.05,
+  "same_conditions": ["population", "steps", "arrival_count", "arrival_profile"],
+  "pair_scopes": ["same_seed", "cross_seed"],
+  "observation_versions": ["native_six_bins", "half_width_bins", "quarter_width_bins"],
+  "bootstrap_replicates": 2000,
+  "bootstrap_seed": 20261203,
+  "primary_target": "TCR",
+  "targets": ["TCR", "ACT", "UTC"],
+  "retain_all_versions": true,
+  "change_physical_runs": false,
+  "change_model_parameters": false
+}
