@@ -1,0 +1,19 @@
+measurement,basis,target,comparison,delta_rho,ci_low,ci_high
+quarter_width_bins,financial_plus_H,TCR,Ours - Linear,0.007155646512351566,0.0,0.13138686131386856
+quarter_width_bins,financial_plus_H,ACT,Ours - Linear,-0.025000000000000022,-0.2956204379562044,0.0
+quarter_width_bins,financial_plus_H,UTC,Ours - Linear,-0.007142857142857145,-0.13138686131386856,0.0
+quarter_width_bins,financial_plus_H,TCR,Ours - Shannon,0.31663735817155525,-1.0720684835942924,1.405601296178618
+quarter_width_bins,financial_plus_H,ACT,Ours - Shannon,0.4,-0.5320754716981132,1.1732851985559567
+quarter_width_bins,financial_plus_H,UTC,Ours - Shannon,0.09285714285714285,-1.03971119133574,1.0794223826714802
+quarter_width_bins,financial_plus_H,TCR,Ours - Shannon-P,0.05366734884263649,0.0,0.23853211009174313
+quarter_width_bins,financial_plus_H,ACT,Ours - Shannon-P,-0.021428571428571436,-0.2956204379562044,0.003649635036496346
+quarter_width_bins,financial_plus_H,UTC,Ours - Shannon-P,0.03214285714285714,-0.09908256880733946,0.0948905109489051
+quarter_width_bins,financial_plus_H,TCR,Ours - EWM-TOPSIS,1.0053683349853901,0.2736579159312187,1.6462093862815885
+quarter_width_bins,financial_plus_H,ACT,Ours - EWM-TOPSIS,-0.1607142857142857,-0.8775547445255474,0.7386086184959476
+quarter_width_bins,financial_plus_H,UTC,Ours - EWM-TOPSIS,0.6357142857142857,-0.07235401459853998,1.1425182481751823
+quarter_width_bins,financial_plus_H,TCR,Ours - MEREC-CoCoSo,0.7352426791441198,0.2032640733580786,1.339350180505415
+quarter_width_bins,financial_plus_H,ACT,Ours - MEREC-CoCoSo,0.10357142857142856,-0.4830188679245283,0.5364963503649636
+quarter_width_bins,financial_plus_H,UTC,Ours - MEREC-CoCoSo,0.4357142857142857,0.11009174311926606,0.9233576642335766
+quarter_width_bins,financial_plus_H,TCR,Ours - CRITIC-EDAS,0.7584985303092622,0.2032640733580786,1.2454873646209386
+quarter_width_bins,financial_plus_H,ACT,Ours - CRITIC-EDAS,-0.05714285714285716,-0.6385321100917432,0.4124087591240876
+quarter_width_bins,financial_plus_H,UTC,Ours - CRITIC-EDAS,0.6071428571428572,0.11009174311926606,0.9343065693430657

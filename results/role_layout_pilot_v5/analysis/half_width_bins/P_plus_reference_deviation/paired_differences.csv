@@ -1,0 +1,19 @@
+measurement,basis,target,comparison,delta_rho,ci_low,ci_high
+half_width_bins,P_plus_reference_deviation,TCR,Ours - Linear,0.0,0.0,0.0
+half_width_bins,P_plus_reference_deviation,ACT,Ours - Linear,0.0,0.0,0.0
+half_width_bins,P_plus_reference_deviation,UTC,Ours - Linear,0.0,0.0,0.0
+half_width_bins,P_plus_reference_deviation,TCR,Ours - Shannon,0.6028632186656164,-0.6626678440283129,1.5487364620938628
+half_width_bins,P_plus_reference_deviation,ACT,Ours - Shannon,0.3035714285714286,-1.0189436716705689,1.4963503649635035
+half_width_bins,P_plus_reference_deviation,UTC,Ours - Shannon,0.5107142857142857,-0.6715328467153284,1.6386861313868613
+half_width_bins,P_plus_reference_deviation,TCR,Ours - Shannon-P,0.0,0.0,0.0
+half_width_bins,P_plus_reference_deviation,ACT,Ours - Shannon-P,0.0,0.0,0.0
+half_width_bins,P_plus_reference_deviation,UTC,Ours - Shannon-P,0.0,0.0,0.0
+half_width_bins,P_plus_reference_deviation,TCR,Ours - EWM-TOPSIS,0.026833674421318232,-0.08751579457912595,0.11552346570397111
+half_width_bins,P_plus_reference_deviation,ACT,Ours - EWM-TOPSIS,-0.06428571428571428,-0.18772563176895304,0.0
+half_width_bins,P_plus_reference_deviation,UTC,Ours - EWM-TOPSIS,0.02857142857142858,-0.08759124087591241,0.10108303249097472
+half_width_bins,P_plus_reference_deviation,TCR,Ours - MEREC-CoCoSo,0.18604680932113976,-0.9298553174032128,1.0364963503649636
+half_width_bins,P_plus_reference_deviation,ACT,Ours - MEREC-CoCoSo,0.2571428571428572,-0.6313868613138687,1.1335740072202167
+half_width_bins,P_plus_reference_deviation,UTC,Ours - MEREC-CoCoSo,0.10714285714285714,-0.8628158844765343,1.1805054151624548
+half_width_bins,P_plus_reference_deviation,TCR,Ours - CRITIC-EDAS,0.5974964837813528,-0.6063674348268262,1.4975902363892049
+half_width_bins,P_plus_reference_deviation,ACT,Ours - CRITIC-EDAS,0.19285714285714287,-1.0,1.4512635379061374
+half_width_bins,P_plus_reference_deviation,UTC,Ours - CRITIC-EDAS,0.5,-0.5176641676987536,1.5853211009174313
