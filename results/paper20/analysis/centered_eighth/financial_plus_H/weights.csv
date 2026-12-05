@@ -1,0 +1,16 @@
+method,criterion,benefit,weight
+MEREC-CoCoSo,current_booked_revenue,True,0.013967420238650895
+MEREC-CoCoSo,current_booked_processing,False,0.011805090017575532
+MEREC-CoCoSo,current_booked_movement,False,0.016615162113483555
+MEREC-CoCoSo,current_booked_operating,False,0.0
+MEREC-CoCoSo,H,True,0.95761232763029
+CRITIC-EDAS,current_booked_revenue,True,0.3695413978419929
+CRITIC-EDAS,current_booked_processing,False,0.22200025719520197
+CRITIC-EDAS,current_booked_movement,False,0.17675153306841365
+CRITIC-EDAS,current_booked_operating,False,0.0
+CRITIC-EDAS,H,True,0.23170681189439132
+LOPCOW-MARCOS,current_booked_revenue,True,0.20247354854866023
+LOPCOW-MARCOS,current_booked_processing,False,0.2385073721261604
+LOPCOW-MARCOS,current_booked_movement,False,0.32280859131946277
+LOPCOW-MARCOS,current_booked_operating,False,0.0
+LOPCOW-MARCOS,H,True,0.2362104880057165

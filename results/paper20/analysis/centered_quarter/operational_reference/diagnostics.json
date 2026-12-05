@@ -1,0 +1,201 @@
+{
+  "MEREC-CoCoSo": {
+    "constant_columns": [
+      1
+    ],
+    "raw_zero_positions_active": [
+      [
+        25,
+        1
+      ],
+      [
+        38,
+        1
+      ],
+      [
+        70,
+        1
+      ],
+      [
+        71,
+        1
+      ],
+      [
+        85,
+        1
+      ],
+      [
+        115,
+        1
+      ],
+      [
+        130,
+        1
+      ],
+      [
+        190,
+        1
+      ],
+      [
+        191,
+        1
+      ],
+      [
+        220,
+        1
+      ],
+      [
+        235,
+        1
+      ],
+      [
+        236,
+        1
+      ],
+      [
+        250,
+        1
+      ],
+      [
+        296,
+        1
+      ]
+    ],
+    "relative_raw_floor": 1e-08,
+    "cocoso_r_floor_used": false,
+    "equal_weight_fallback": false,
+    "removed_denominator": 5
+  },
+  "CRITIC-EDAS": {
+    "constant_columns": [
+      1
+    ],
+    "equal_weight_fallback": false,
+    "zero_positive_deviation": false,
+    "zero_negative_deviation": false
+  },
+  "LOPCOW-MARCOS": {
+    "constant_columns": [
+      1
+    ],
+    "ddof": 1,
+    "relative_floor": 1e-08,
+    "weighting_uses_unmodified_raw": true,
+    "zero_positions_active": [
+      [
+        25,
+        1
+      ],
+      [
+        38,
+        1
+      ],
+      [
+        70,
+        1
+      ],
+      [
+        71,
+        1
+      ],
+      [
+        85,
+        1
+      ],
+      [
+        115,
+        1
+      ],
+      [
+        130,
+        1
+      ],
+      [
+        190,
+        1
+      ],
+      [
+        191,
+        1
+      ],
+      [
+        220,
+        1
+      ],
+      [
+        235,
+        1
+      ],
+      [
+        236,
+        1
+      ],
+      [
+        250,
+        1
+      ],
+      [
+        296,
+        1
+      ]
+    ],
+    "floored_positions_active": [
+      [
+        25,
+        1
+      ],
+      [
+        38,
+        1
+      ],
+      [
+        70,
+        1
+      ],
+      [
+        71,
+        1
+      ],
+      [
+        85,
+        1
+      ],
+      [
+        115,
+        1
+      ],
+      [
+        130,
+        1
+      ],
+      [
+        190,
+        1
+      ],
+      [
+        191,
+        1
+      ],
+      [
+        220,
+        1
+      ],
+      [
+        235,
+        1
+      ],
+      [
+        236,
+        1
+      ],
+      [
+        250,
+        1
+      ],
+      [
+        296,
+        1
+      ]
+    ]
+  }
+}

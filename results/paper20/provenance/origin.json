@@ -1,0 +1,5 @@
+{
+  "source": "lopcow_marcos_comparison/original20/profit_loss_plus_reference_deviation/samples_inputs_and_scores.csv",
+  "source_sha256": "4331f6dad708dd9b5ffa15adc24d5e2b7cf2041f6da0e60e34533ade30820df4",
+  "description": "Selected retained scores and actual targets frozen before cleanup; used only for reconciliation, never as scoring inputs."
+}

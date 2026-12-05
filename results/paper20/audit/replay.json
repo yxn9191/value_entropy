@@ -1,0 +1,118 @@
+{
+  "status": "passed",
+  "selection_fixed_before_replay": [
+    [
+      13400,
+      1,
+      0.75
+    ],
+    [
+      13409,
+      4,
+      1.0
+    ],
+    [
+      13419,
+      16,
+      1.25
+    ]
+  ],
+  "cases": [
+    {
+      "run_id": "seed-13400_grades-1_resource-0.75_metered_ratio-1",
+      "semantic_run_summary_identical": true,
+      "identical_decompressed_artifacts": [
+        "agents.csv",
+        "bookings.csv.gz",
+        "broker_execution.csv.gz",
+        "broker_jobs.csv.gz",
+        "broker_operations.jsonl.gz",
+        "broker_queue_events.jsonl.gz",
+        "calibration_agents.csv",
+        "calibration_bookings.csv.gz",
+        "catfish.csv",
+        "coverage_checks.csv",
+        "coverage_contracts.csv",
+        "exogenous.json",
+        "independent_operation_profile.csv",
+        "involution.csv",
+        "lifecycle_events.csv.gz",
+        "matthew.csv",
+        "operating_cost_events.csv.gz",
+        "orders.csv.gz",
+        "parent_events.csv.gz",
+        "parents.csv",
+        "processing_records.csv",
+        "realized_revenues.csv.gz",
+        "registry.json"
+      ],
+      "artifact_count": 23
+    },
+    {
+      "run_id": "seed-13409_grades-4_resource-1_metered_ratio-1",
+      "semantic_run_summary_identical": true,
+      "identical_decompressed_artifacts": [
+        "agents.csv",
+        "bookings.csv.gz",
+        "broker_execution.csv.gz",
+        "broker_jobs.csv.gz",
+        "broker_operations.jsonl.gz",
+        "broker_queue_events.jsonl.gz",
+        "calibration_agents.csv",
+        "calibration_bookings.csv.gz",
+        "catfish.csv",
+        "coverage_checks.csv",
+        "coverage_contracts.csv",
+        "exogenous.json",
+        "independent_operation_profile.csv",
+        "involution.csv",
+        "lifecycle_events.csv.gz",
+        "matthew.csv",
+        "operating_cost_events.csv.gz",
+        "orders.csv.gz",
+        "parent_events.csv.gz",
+        "parents.csv",
+        "processing_records.csv",
+        "realized_revenues.csv.gz",
+        "registry.json"
+      ],
+      "artifact_count": 23
+    },
+    {
+      "run_id": "seed-13419_grades-16_resource-1.25_metered_ratio-1",
+      "semantic_run_summary_identical": true,
+      "identical_decompressed_artifacts": [
+        "agents.csv",
+        "bookings.csv.gz",
+        "broker_execution.csv.gz",
+        "broker_jobs.csv.gz",
+        "broker_operations.jsonl.gz",
+        "broker_queue_events.jsonl.gz",
+        "calibration_agents.csv",
+        "calibration_bookings.csv.gz",
+        "catfish.csv",
+        "coverage_checks.csv",
+        "coverage_contracts.csv",
+        "exogenous.json",
+        "independent_operation_profile.csv",
+        "involution.csv",
+        "lifecycle_events.csv.gz",
+        "matthew.csv",
+        "operating_cost_events.csv.gz",
+        "orders.csv.gz",
+        "parent_events.csv.gz",
+        "parents.csv",
+        "processing_records.csv",
+        "realized_revenues.csv.gz",
+        "registry.json"
+      ],
+      "artifact_count": 23
+    }
+  ],
+  "excluded_comparisons": [
+    "elapsed wall time",
+    "runtime warning log",
+    "gzip header timestamps"
+  ],
+  "replay_code_sha256": "be02ec235ea5bca614b1daf3dc53cce8d02ff7eb278a7a449a09f72b59853f56"
+}

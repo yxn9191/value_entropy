@@ -1,0 +1,17 @@
+agent_id,elapsed_days,busy_days,idle_days,future_forecast_days,all_days_covered_once
+8,960,496,464,0,True
+12,960,510,450,0,True
+10,960,500,460,0,True
+1,960,478,482,0,True
+13,960,569,391,0,True
+4,960,518,442,0,True
+5,960,462,498,0,True
+15,960,529,431,0,True
+7,960,517,443,0,True
+6,960,523,437,0,True
+2,960,584,376,0,True
+3,960,582,378,0,True
+16,960,453,507,0,True
+9,960,643,317,0,True
+14,960,498,462,0,True
+11,960,442,518,0,True

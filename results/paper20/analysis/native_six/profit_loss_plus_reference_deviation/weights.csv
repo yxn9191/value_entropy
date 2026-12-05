@@ -1,0 +1,10 @@
+method,criterion,benefit,weight
+MEREC-CoCoSo,gain,True,0.4913144372958572
+MEREC-CoCoSo,loss,False,0.0
+MEREC-CoCoSo,reference_deviation,False,0.5086855627041428
+CRITIC-EDAS,gain,True,0.7417909168478716
+CRITIC-EDAS,loss,False,0.0
+CRITIC-EDAS,reference_deviation,False,0.2582090831521284
+LOPCOW-MARCOS,gain,True,0.28276916448575773
+LOPCOW-MARCOS,loss,False,0.0
+LOPCOW-MARCOS,reference_deviation,False,0.7172308355142424

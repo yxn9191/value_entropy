@@ -1,0 +1,87 @@
+{
+  "original_commit": "0c211ccf44a3cf6d86bd9cde1cfabf85c881afd2",
+  "trajectory_generation_commit": "2ad31b8afcda71c87b60d081d911d5731f205310",
+  "extraction_source_commit": "f1959e30d",
+  "functions": {
+    "example/natural_validation/common.py": {
+      "sha256": "259b08985e173680440d071dd41b5c921dcd695527d63fec9ae5ed69316aa2e2",
+      "copied_as": "common.py"
+    },
+    "example/uniform_runtime_accounting/service.py": {
+      "sha256": "940bf35496dd56b70f0e4b8ee78020069bb3ab472fde8844719744629c0b9d20",
+      "copied_as": "accounting.py"
+    },
+    "example/natural_validation/repaired.py": {
+      "sha256": "9f11b13260091451c7d07e19137a966650905a91bd31c89bacf01bfe8c85c8c9",
+      "extracted": [
+        "AuditedService",
+        "LifecycleRepairedNetwork"
+      ]
+    },
+    "example/paper_directory_runtime/broker.py": {
+      "sha256": "dff2e6d960acac500f8ecc7ecf0ed90bfdaef97515121baf20cf7961a67245f0",
+      "copied_as": "ranking.py"
+    },
+    "example/bounded_directory_runtime/broker.py": {
+      "sha256": "de5107736a4eb93806a4a434a7695711890417e2af119802ec20e9e57feef47d",
+      "copied_as": "broker.py"
+    },
+    "example/natural_validation/run.py": {
+      "sha256": "622616f10ed5af42e16e6e71bc0e038a3ed8af55a639ff8f3fe2cbe46b83d6ae",
+      "extracted": [
+        "PolicyDriver",
+        "load_policy",
+        "extract"
+      ]
+    },
+    "example/candidate_budget_validation/run.py": {
+      "sha256": "4a2c3831a3d976eeafcf6f7572613a8c393f6d0c9c90f02a1e1ed3f586ac0aa2",
+      "extracted": [
+        "memoized_utility"
+      ]
+    },
+    "example/stage_workload_followup/run.py": {
+      "sha256": "5cef89b7e36c7c839402b0d0ac8095d22e34dca6f013b87070f72c3ca87a73ee",
+      "extracted": [
+        "coverage"
+      ]
+    },
+    "example/bounded_directory_runtime/run.py": {
+      "sha256": "7274061498d0cb969e202f53dcb9bca52af7d06d9c376eb97bed589d57ac4077",
+      "extracted": [
+        "streams",
+        "run_one"
+      ]
+    },
+    "example/bounded_directory_runtime/verify.py": {
+      "sha256": "b44b9fcd3695dae833a0f385932759f34d8cc1e926f20fe68596f9a769a56900",
+      "copied_as": "verify_events.py"
+    },
+    "example/utility_niche_validation/evaluators.py": {
+      "sha256": "ca635b7c863e55b268747ebab02091440e38c0725ca6286af98f31cde1342389",
+      "extracted": [
+        "Result",
+        "_prepare",
+        "_minmax",
+        "_full_weights",
+        "_tie",
+        "merec_cocoso",
+        "critic_edas"
+      ]
+    },
+    "example/lopcow_marcos_validation/operator.py": {
+      "sha256": "8052fee1bf107e52006fd27c9750a69937c0eabd4e939f4c9079cf730061e6d8",
+      "copied_as": "lopcow_marcos.py"
+    },
+    "example/lopcow_marcos_validation/validate.py": {
+      "sha256": "2d42243f08c0ae97aa0e486014a5396ca42db5ce6f1900ff595e6bbe2922bfc8",
+      "copied_as": "test_lopcow.py"
+    },
+    "example/bounded_directory_runtime/test_broker.py": {
+      "sha256": "867593073ea1a666288b90429234d764ecb675eb1bb00c5abfc2b2f50fbbbc9a",
+      "copied_as": "test_broker.py"
+    }
+  },
+  "native_mean_adapter": "Existing native_order_export_adapter: sequential Python sum, not numpy mean",
+  "imports_relocated_only": true
+}

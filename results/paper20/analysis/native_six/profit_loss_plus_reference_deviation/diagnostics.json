@@ -1,0 +1,30 @@
+{
+  "MEREC-CoCoSo": {
+    "constant_columns": [
+      1
+    ],
+    "raw_zero_positions_active": [],
+    "relative_raw_floor": 1e-08,
+    "cocoso_r_floor_used": false,
+    "equal_weight_fallback": false,
+    "removed_denominator": 2
+  },
+  "CRITIC-EDAS": {
+    "constant_columns": [
+      1
+    ],
+    "equal_weight_fallback": false,
+    "zero_positive_deviation": false,
+    "zero_negative_deviation": false
+  },
+  "LOPCOW-MARCOS": {
+    "constant_columns": [
+      1
+    ],
+    "ddof": 1,
+    "relative_floor": 1e-08,
+    "weighting_uses_unmodified_raw": true,
+    "zero_positions_active": [],
+    "floored_positions_active": []
+  }
+}

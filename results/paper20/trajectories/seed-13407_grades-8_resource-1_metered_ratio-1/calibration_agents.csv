@@ -1,0 +1,17 @@
+run_id,agent_id,node,service_type,U_i,equipment,directory_id
+seed-13407_grades-8_resource-1_metered_ratio-1,5,4,C,43.40833333333333,1.3214285714285714,28
+seed-13407_grades-8_resource-1_metered_ratio-1,15,14,B,23.55,0.6785714285714286,23
+seed-13407_grades-8_resource-1_metered_ratio-1,6,5,C,23.4,0.6785714285714286,23
+seed-13407_grades-8_resource-1_metered_ratio-1,4,3,B,13.791666666666666,0.4642857142857143,20
+seed-13407_grades-8_resource-1_metered_ratio-1,10,9,A,43.65833333333333,1.3214285714285714,28
+seed-13407_grades-8_resource-1_metered_ratio-1,8,7,C,51.225,1.5357142857142856,29
+seed-13407_grades-8_resource-1_metered_ratio-1,13,12,C,4.783333333333333,0.25,18
+seed-13407_grades-8_resource-1_metered_ratio-1,14,13,A,51.325,1.5357142857142856,29
+seed-13407_grades-8_resource-1_metered_ratio-1,1,0,B,35.891666666666666,1.1071428571428572,26
+seed-13407_grades-8_resource-1_metered_ratio-1,16,15,A,14.241666666666667,0.4642857142857143,20
+seed-13407_grades-8_resource-1_metered_ratio-1,7,6,C,32.608333333333334,0.8928571428571428,25
+seed-13407_grades-8_resource-1_metered_ratio-1,2,1,C,2.691666666666667,0.25,18
+seed-13407_grades-8_resource-1_metered_ratio-1,9,8,A,56.95,1.75,31
+seed-13407_grades-8_resource-1_metered_ratio-1,11,10,B,57.1,1.75,31
+seed-13407_grades-8_resource-1_metered_ratio-1,12,11,C,32.90833333333333,0.8928571428571428,25
+seed-13407_grades-8_resource-1_metered_ratio-1,3,2,C,38.18333333333333,1.1071428571428572,26
