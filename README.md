@@ -19,6 +19,7 @@ score the same recorded runs offline. They do not control or train the agents.
 
 ## Paper table and data
 
+- [Latest Fig. 7 vector PDF: N=100, seeds 0-4](results/figure7/figure7_mean_median.pdf)
 - [Final table](results/paper20/analysis/paper_table.md)
 - [Numeric table, full precision](results/paper20/analysis/paper_table.csv)
 - [Sample-level inputs, targets and scores](results/paper20/analysis/primary_samples_and_scores.csv)

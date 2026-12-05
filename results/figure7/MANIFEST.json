@@ -1,0 +1,34 @@
+{
+  "status": "complete",
+  "population": 100,
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "displayed_steps": [
+    80,
+    130,
+    200
+  ],
+  "all_retained_steps": [
+    30,
+    80,
+    130,
+    200
+  ],
+  "observations": 2000,
+  "source_is_published_figure_raw_data": false,
+  "source_values_changed": false,
+  "error_bars": "sample standard deviation across seeds, ddof=1",
+  "files": {
+    "figure7_mean_median.pdf": "30cf2cdc9a3441809912fba3e99d4f5ace99e5183fb400787b190fba7cc5f079",
+    "source_capability_snapshots.csv": "83140d0c771aa947d4c9ef4259e12944bba9c58b95569b337203780f9a746f5c",
+    "summary_statistics.csv": "5179d363adbc80e374d3df355741e53c38e1608c3b40ad5450ca46dfa6db2efb",
+    "per_seed_statistics.csv": "c9a27aec1919dfe6396be973427b7d93c9e6a139b122306d9ffdfb782f7b5123",
+    "capability_denominators.csv": "adbb0971ef7f64c2b826bf652c479a9a99a8803f46fb7e0754f8ccbe1b94650e",
+    "README.md": "76cd6a1ea26a9c3d6aea387437d4822775d8d1bcb6836e607fd1abddf5ac060b"
+  }
+}
