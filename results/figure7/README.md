@@ -1,12 +1,14 @@
 # Figure 7: mean and median capability
 
-[Download the vector PDF](figure7_mean_median.pdf).
+- [Mean and median vector PDF](figure7_mean_median.pdf).
+- [Empirical distribution vector PDF](figure7_ecdf.pdf).
+- [Quartile interval vector PDF](figure7_quantile_intervals.pdf).
 
 This is the latest Chinese-language redraw, using the existing original-code
 reproduction with N=100 and seeds 0, 1, 2, 3, 4. It is separate from the N=16,
 seeds 13400-13419 baseline comparison in `results/paper20`.
 
-The displayed times are 80, 130 and 200. Each seed's within-mechanism mean and
+All three figures display only times 80, 130 and 200. Each seed's within-mechanism mean and
 median is calculated first; markers show their equally weighted average across
 five seeds. Error bars are sample standard deviations across seeds (ddof=1).
 They are not confidence intervals or significance tests.
@@ -21,3 +23,7 @@ These records are reproduction data, not the published figure's original raw
 data. No capability formula or observation value was changed for this redraw.
 The PDF contains embedded Chinese text and vector elements, rather than a
 raster screenshot. SHA-256 values are recorded in MANIFEST.json.
+
+All capability axes use ordinary linear scales and the same variable label.
+Long explanatory footers have been removed, and legends are separated from axis labels.
+The underlying recorded values and numerical summaries are unchanged.

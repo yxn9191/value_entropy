@@ -24,11 +24,22 @@
   "source_values_changed": false,
   "error_bars": "sample standard deviation across seeds, ddof=1",
   "files": {
-    "figure7_mean_median.pdf": "30cf2cdc9a3441809912fba3e99d4f5ace99e5183fb400787b190fba7cc5f079",
-    "source_capability_snapshots.csv": "83140d0c771aa947d4c9ef4259e12944bba9c58b95569b337203780f9a746f5c",
-    "summary_statistics.csv": "5179d363adbc80e374d3df355741e53c38e1608c3b40ad5450ca46dfa6db2efb",
+    "figure7_quantile_intervals.pdf": "a8fdacc981d7d9c54cae96f784894cf2cc4f8839d8d50f744ac7e554fd548e3b",
+    "figure7_ecdf.pdf": "d60001f9d1fad0f192b26b9e847b691aad54a338bec38eba59d61dbc245329c6",
     "per_seed_statistics.csv": "c9a27aec1919dfe6396be973427b7d93c9e6a139b122306d9ffdfb782f7b5123",
+    "figure7_mean_median.pdf": "f1206913df6cf03e2805386af957997873d1d68388a6c4ca02d0fe4f9e7c61f5",
+    "README.md": "d97107f297ff687584a4294335f44c3f2462c294a54e83b93595fcdeb9c557ee",
     "capability_denominators.csv": "adbb0971ef7f64c2b826bf652c479a9a99a8803f46fb7e0754f8ccbe1b94650e",
-    "README.md": "76cd6a1ea26a9c3d6aea387437d4822775d8d1bcb6836e607fd1abddf5ac060b"
-  }
+    "source_capability_snapshots.csv": "83140d0c771aa947d4c9ef4259e12944bba9c58b95569b337203780f9a746f5c",
+    "summary_statistics.csv": "5179d363adbc80e374d3df355741e53c38e1608c3b40ad5450ca46dfa6db2efb"
+  },
+  "figures": [
+    "figure7_mean_median.pdf",
+    "figure7_ecdf.pdf",
+    "figure7_quantile_intervals.pdf"
+  ],
+  "all_displayed_axis_scales": "linear",
+  "long_figure_footers_removed": true,
+  "legend_layout": "separate from axis labels",
+  "displayed_observations": 1500
 }
